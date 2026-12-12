@@ -1,22 +1,19 @@
 ---
 title: HowToPlay
 created: 2026-06-19
-updated: 2026-11-02
+updated: 2026-12-12
 type: query
 tags: [wa-tutorial, wa-faq]
 sources: []
 screenshots:
-  - queries/images/how-to-play-worldai/step1-dashboard-desktop.png
-  - queries/images/how-to-play-worldai/step2-wizard-setting-desktop.png
-  - queries/images/how-to-play-worldai/step2-wizard-setting-mobile.png
-  - queries/images/how-to-play-worldai/step3-wizard-launch-desktop.png
+  - assets/paper-2026-12/dashboard-controls.png
+  - assets/paper-2026-12/choose-campaign.png
+  - assets/paper-2026-12/campaign-details.png
+  - assets/paper-2026-12/ready-to-launch.png
   - queries/images/how-to-play-worldai/step4-character-creation-review-desktop.png
   - queries/images/how-to-play-worldai/step6-opening-scene-desktop.png
   - queries/images/how-to-play-worldai/step6-opening-scene-mobile.png
   - queries/images/how-to-play-worldai/step7-first-action-desktop.png
-  - queries/images/how-to-play-worldai/step3-custom-wizard-setting-mobile.png
-  - queries/images/how-to-play-worldai/step3-custom-wizard-plot-mobile.png
-  - queries/images/how-to-play-worldai/step3-avatar-portrait-mobile.jpg
   - queries/images/how-to-play-worldai/step6-choices-act-think-god-mobile.png
   - queries/images/how-to-play-worldai/step6-scene-illustration-mobile.png
   - queries/images/how-to-play-worldai/step4-character-creation-review-mobile.png
@@ -28,9 +25,9 @@ screenshots:
 
 Your first 30 minutes with the game, step by step.
 
-**The short version:** sign in, click **Play a campaign**, choose the custom path, describe the world and character you want, add an optional portrait, and **Enter the World**. You do not need to know the rules before playing. **Dragon Knight Campaign** is the ready-made quick start if you want to skip designing a world.
+**The short version:** sign in, click **Play a campaign**, choose the custom path, describe the world and character you want, add an optional portrait, and **Enter the World**. You do not need to know the rules before playing. **Dragon Knight campaign quickstart** is the ready-made option if you want to skip designing a world.
 
-The Dragon Knight screenshots are real captures from a playthrough and show an earlier interface; the custom-world screenshot shows an example setup. The Game of Thrones wizard and play screenshots show the present interface. Use the written steps for the current labels and controls. See [Screenshot provenance](#screenshot-provenance) for dates and viewports.
+The dashboard and setup screenshots show the Paper web interface. Older playthrough screenshots are kept as examples of the story, not as current setup instructions. See [Screenshot provenance](#screenshot-provenance).
 
 ## Before you start
 
@@ -43,61 +40,29 @@ You'll need a web browser and a Google account. That's it — playing includes a
 
 You'll land on your **My Campaigns** dashboard. Every session starts here: launch new campaigns, search your history, pick up where you left off.
 
-![My Campaigns dashboard — empty state, with the new-campaign button in the top-right. This capture is from an earlier build where that button read "Start New Campaign"](images/how-to-play-worldai/step1-dashboard-desktop.png)
+![Paper dashboard controls: Play a campaign, Search campaigns, and Show Filters](../assets/paper-2026-12/dashboard-controls.png)
 
 ## Step 2 — Open the Campaign Wizard
 
-From the dashboard, click the 📜 **Play a campaign** button in the top-right. That opens the [CampaignWizard](../concepts/CampaignWizard.md): two screens, **Choose Your Campaign** then **Ready to Launch!**.
+From **My Campaigns**, select **Play a campaign**. Choose **Play a campaign** on the first wizard screen to create your own story, or **Dragon Knight campaign quickstart** to start with a ready-made world and hero.
+
+![Paper campaign wizard with the custom and Dragon Knight quickstart cards](../assets/paper-2026-12/choose-campaign.png)
 
 ## Step 3 — Pick a campaign
 
-Screen one offers two cards:
+On the custom path:
 
-- **Play a campaign** — the custom path. You describe your own world: the **Setting / World** field takes anything you type (Naruto, Baldur's Gate 3, your own setting) and offers eight one-click suggestions, none of which come with pre-written lore.
-- **Dragon Knight Campaign** — the one ready-made module. Full lore, a pre-built hero (Ser Arion, level 1 Paladin), two companions, and a tuned opening scene.
+2. **Choose universe:** pick a suggestion or type your own world.
+3. **Favourite character:** name the character you want to play. You can also set their gender here.
+4. **What-if:** describe the change or starting premise you want to explore.
+5. **Timeline & details:** add an optional era and put your lore, background or campaign bible in **Campaign details**.
+6. **Ready to Launch!:** review the campaign summary, adjust the title if needed, and choose **Enter the World**. Adding a portrait is optional.
 
-> **A naming trap:** the dashboard button you just clicked and the first card here are both called **Play a campaign**. They are not the same thing — the button opens the wizard, the card chooses the custom path.
+![Paper wizard on screen 5: enter an optional era and campaign details, then choose Next](../assets/paper-2026-12/campaign-details.png)
 
-**Start with your own story:** keep **Play a campaign** selected. Choose a familiar universe or invent one, then fill in:
+![Paper launch screen with the Enter the World button](../assets/paper-2026-12/ready-to-launch.png)
 
-1. **Setting / World** — an existing fictional world or your own idea.
-2. **Timeline / Era** — when the story happens; optional.
-3. **Favourite Character / Chosen Protagonist** — who you want to play, or leave it blank for a generated protagonist.
-4. **Setting / world for your adventure** — where you begin and what the world feels like.
-5. **Plot / What-If Direction** — what you want to explore or change.
-6. **Campaign Title** — a name you will recognize on the dashboard.
-7. **Campaign description prompt** — open **Expand** for optional backstory, world lore, tone, or house rules. A few sentences work; a full world bible is optional.
-
-For example: *A young courier in a floating city discovers that the royal mail contains memories stolen from its citizens. I want mystery, unlikely friendships, and choices that change the city.*
-
-![Custom campaign fields and expanded description prompt, shown in an earlier interface](../assets/fresh_screenshots/02_wizard_step1_description_prompt.png)
-
-![Current mobile wizard: keep Play a campaign selected, then fill in Setting / World, Timeline / Era, and the character](images/how-to-play-worldai/step3-custom-wizard-setting-mobile.png)
-
-![Current mobile wizard, further down: protagonist, plot / what-if, and campaign title filled in, with Next at the bottom](images/how-to-play-worldai/step3-custom-wizard-plot-mobile.png)
-
-**Want a quick start instead?** Choose **Dragon Knight Campaign**. It fills in the world and Ser Arion's character for you. The screenshots below show that optional path.
-
-![Campaign Wizard — Step 1, Choose Your Campaign, captured after clicking the Dragon Knight Campaign card (yellow border), with title "Dragon Knight" and character "Ser Arion" filled in. In this earlier build Dragon Knight was the first card and the custom card read "Custom Campaign"](images/how-to-play-worldai/step2-wizard-setting-desktop.png)
-
-**Same screen on mobile** (390×844, iPhone):
-
-![Campaign Wizard mobile — Step 1, after clicking the Dragon Knight card](images/how-to-play-worldai/step2-wizard-setting-mobile.png)
-
-Click **Next** and the wizard moves to screen two, **Ready to Launch!** Check the summary, then click **Enter the World** — it sits right under the heading, and again at the bottom next to **Previous**.
-
-Before launching, you can add an optional character portrait:
-
-- **AI generate portrait:** check the suggested **Character description** and portrait status. If generation has not started, choose **Generate portrait**. The first portrait may attach automatically; if a preview awaits your decision, choose **Use this portrait**. Use **Regenerate** for a different version or **Cancel** to keep your current portrait.
-- **Upload your own:** select an image from your device and drag it inside the portrait circle to position it.
-
-You can skip this and add a portrait later by tapping the avatar slot in the game header. An existing portrait also offers **AI Portrait**, **Change Photo**, and **Remove**. See [the full portrait guide](../concepts/CampaignWizard.md#2-character-portrait-avatar).
-
-![Current mobile Ready to Launch: AI generate portrait selected, a generated portrait, and the editable Character description](images/how-to-play-worldai/step3-avatar-portrait-mobile.jpg)
-
-![Campaign Wizard — Step 2, Ready to Launch, scrolled down to the optional Character Avatar uploader and the Campaign Summary card. Padlocks mark the rows Dragon Knight fills in for you](images/how-to-play-worldai/step3-wizard-launch-desktop.png)
-
-Going custom instead? Write 1-3 sentences in the **Setting / world for your adventure** field, or open the **Campaign description prompt** (the last field, behind an **Expand** button) and paste a whole world bible — length is almost never your constraint. See [CampaignDesign](../concepts/CampaignDesign.md).
+At launch, choose **AI generate portrait** or **Upload your own** if you want an avatar. You can skip the portrait and add it from the game header later. See [the full portrait guide](../concepts/CampaignWizard.md#2-character-portrait-avatar).
 
 ## Step 4 — Create your character
 
@@ -115,7 +80,7 @@ For the Dragon Knight quick start, accept the pre-filled character with **Finish
 
 In a custom campaign where your description already names a character, the GM opens with a **Character Creation Review** for the character built from your description. Choose **Finish Character Creation and Start Game** to accept it, or **Edit Character** to change it first.
 
-![Current mobile Character Creation Review for a custom campaign: the review title, the choice already made, and the session summary that follows](images/how-to-play-worldai/step4-character-creation-review-mobile.png)
+![Paper mobile example Character Creation Review for a custom campaign: the review title, the choice already made, and the session summary that follows](images/how-to-play-worldai/step4-character-creation-review-mobile.png)
 
 ![Character Creation Review — the GM presents Ser Arion's build (STR 16, CON 14, CHA 16, Lvl 1 Paladin) before the narrative begins. The three choices are Finish Character Creation and Start Game, Edit Character, and Custom Class, followed by the earlier interface's Custom Action row and a final "start the adventure" confirmation](images/how-to-play-worldai/step4-character-creation-review-desktop.png)
 
@@ -141,17 +106,18 @@ It establishes:
 
 Every story turn is a scene to read first. The narrator describes what is happening, and then you decide what your character does next. A summary above it tracks your location, level, HP, XP, and gold, with **Equipment**, **Stats**, and **Spells** buttons beneath it.
 
-![Current mobile story view: session summary, resources, a reward, and the narrator's scene](images/how-to-play-worldai/step5-narrative-hud-mobile.png)
+![Paper mobile example story view: session summary, resources, a reward, and the narrator's scene](images/how-to-play-worldai/step5-narrative-hud-mobile.png)
 
 Some scenes also include an AI illustration. Below the story, **Your move** asks what you do next.
 
-![Current mobile story view: a scene illustration followed by Your move and the first suggestions](images/how-to-play-worldai/step6-scene-illustration-mobile.png)
+![Paper mobile example story view: a scene illustration followed by Your move and the first suggestions](images/how-to-play-worldai/step6-scene-illustration-mobile.png)
 
 ## Step 6 — Take your first action
 
 Read down to **Your move** and **What do you do?** beneath the latest scene. Tap a numbered choice to play it immediately, or type your own in the message box and press **Send**. Tap the chevron beside a choice to reveal its details and any pros and cons inline; opening those details does not play the action. Below the choices, a dashed gold hint reminds you: *Something else? Write it in the box below.* (tapping it focuses the message box; typing or dismissing hides it).
 
-![Current mobile play screen: numbered suggestions under What do you do?, the Something else hint, and the Act / Think / God switch below the message box](images/how-to-play-worldai/step6-choices-act-think-god-mobile.png)
+
+![Earlier Paper mobile example: numbered suggestions under What do you do?, the Something else hint, and the Act / Think / God switch below the message box](images/how-to-play-worldai/step6-choices-act-think-god-mobile.png)
 
 On wide screens, **Show details** opens the choice details together and **Hide details** closes them. You can always use the message box instead of a suggested action. Examples:
 
@@ -174,7 +140,7 @@ They decide how your words are read, and you'll use all three:
 | **Think** | You talking strategy with the GM | No |
 | **God** | You editing the campaign as its administrator | No |
 
-![Current mobile message box in each mode: Act (speak or act as your character), Think (ask for advice, time paused), and God (edit stats, items, the world)](images/how-to-play-worldai/step6-modes-act-think-god-mobile.png)
+![Paper mobile example message box in each mode: Act (speak or act as your character), Think (ask for advice, time paused), and God (edit stats, items, the world)](images/how-to-play-worldai/step6-modes-act-think-god-mobile.png)
 
 Leave it on **Act** for now. **God** is where you fix a wrong stat or change how the GM writes — see [GodModePrompting](../concepts/GodModePrompting.md).
 
@@ -245,6 +211,6 @@ The Dragon Knight playthrough screenshots in `images/how-to-play-worldai/` were 
 
 The session is real. Every line of narration in the pictures was written by the AI Game Master during play — nothing is mocked up, and the "Checking the rulebook..." overlay in the last screenshot is the genuine waiting state while the GM thinks.
 
-The custom-world setup image reused from the wiki's existing screenshot assets shows an earlier interface. Its capture date is not established here; it illustrates the fields, not current portrait behavior.
+The Paper dashboard and wizard images are cropped captures from the web app on 2026-12-12 (1600 × 813 source viewport). The wizard uses fictional details and was not launched.
 
 The seven Game of Thrones screenshots were captured **2026-11-02** in a 430×932 browser viewport (shown at 2× resolution) from a custom campaign. The two wizard screenshots show fields that were filled in but not submitted. The Character Creation Review, story, and choices screenshots show a played campaign at Scene 3. The scene-illustration screenshot is a cropped capture, and the Act / Think / God screenshot stacks three crops of the message box, one per mode. The portrait screenshot is an iPhone capture of the same campaign from 2026-10-27.

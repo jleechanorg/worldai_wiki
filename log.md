@@ -7,6 +7,8 @@
 > Format: `## [YYYY-MM-DD] action | subject`
 > Actions: ingest, update, query, lint, create, archive, delete
 
+## [2026-12-12] update | Refresh the player walkthrough with Paper screenshots and the six-screen custom campaign setup.
+
 ## [2026-11-14] create | Add the WorldAI Mini client and standalone backend source.
 
 ## [2026-11-03] update | Correct Think, God, dice, combat, death, spell, leveling and faction rules against the current game, and link the mode pages together.

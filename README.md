@@ -5,14 +5,11 @@
 ## Quick start: What to do
 
 ```
-Dashboard  ──>  Step 1: Choose Your Campaign  ──>  Step 2: Ready to Launch  ──>  Turn loop (Act / Think / God)
+Dashboard → Choose Your Campaign → custom setup → Ready to Launch → Play
 ```
 
 1. **Open your dashboard**: sign in at [worldarchitect.ai](https://worldarchitect.ai) or the [iPhone/iPad beta on TestFlight](https://testflight.apple.com/join/WRc9S63q) (Continue with Google) to pick up a campaign or start a new one.
-2. **Fill in the 2-step wizard**:
-   - **Step 1 — Choose Your Campaign**: choose **Play a campaign** to build your own world and character. **Dragon Knight** is the optional ready-made quick start. On the custom path, fill in **Setting / World** — one-click suggestions for Game of Thrones, Star Wars, Cyberpunk, The Witcher, Middle-earth, Stranger Things, Marvel and Dune, or type any setting you like — then era, protagonist, adventure setting, and a plot "what-if".
-   - **Campaign description prompt**: the last section of step 1 (section 7 on the custom path) starts collapsed — click **Expand** to open it, then paste a full campaign bible, world lore, faction rules, or premise. A 70,000-character document has been tested and stored intact.
-   - **Step 2 — Ready to Launch**: choose **AI generate portrait** or **Upload your own** for an optional avatar, edit anything on the summary card, and click **Enter the World**.
+2. **Set up your campaign:** choose **Play a campaign** to make your own story or **Dragon Knight campaign quickstart** to play a ready-made adventure. On the six-screen custom path, choose a universe, name your character, and add a what-if. Use **Timeline & details** to add an era and paste lore or a campaign bible into **Campaign details**. At **Ready to Launch!**, review your summary, add a portrait if you want one, and choose **Enter the World**.
 3. **Play turn by turn**:
    - The GM opens the scene and confirms your character sheet.
    - Pick one of the suggested actions — four in ordinary play, three after a God-mode turn — under **Your move**, or type your own action in the message box and press **Send**. Tap a choice's chevron to read its details and any pros and cons inline before committing. Tapping a suggested choice while in Think or God switches back to Act and submits that option. While a turn is in flight, a **Cancel** button appears over the textarea to halt generation and restore your typed draft.
@@ -26,36 +23,34 @@ Dashboard  ──>  Step 1: Choose Your Campaign  ──>  Step 2: Ready to Laun
 
 ### Visual walkthrough
 
-These screenshots show an earlier interface. Follow the written steps for current controls; the game-screen buttons are now **Act / Think / God**, and additional controls live in **⋯ More game actions**.
+The web screenshots below show the Paper theme.
 
-#### 1. My Campaigns Dashboard
-Your saved worlds. Each card shows when you last played it and a line of character, setting and premise. Click one to drop back in.
+#### 1. My Campaigns
+Use **Play a campaign** to start a new story, or search for one you already started.
 
-![My Campaigns Dashboard](assets/fresh_screenshots/01_dashboard_home.png)
+![Paper dashboard controls: Play a campaign, Search campaigns, and Show Filters](assets/paper-2026-12/dashboard-controls.png)
 
-#### 2. Campaign Wizard — Step 1, with the description prompt open
-Set the setting / world, era and protagonist. The last section, **Campaign description prompt**, is where a long world bible goes — it is collapsed until you click **Expand**.
+#### 2. Choose a campaign type
+Pick the custom path or the Dragon Knight quickstart.
 
-![Campaign Wizard Step 1 with Expanded Campaign Description Prompt](assets/fresh_screenshots/02_wizard_step1_description_prompt.png)
+![Screen 1 of 6: custom campaign and Dragon Knight quickstart cards](assets/paper-2026-12/choose-campaign.png)
 
-#### 3. Campaign Wizard — Step 2, Ready to Launch
-Generate a portrait from an editable character description, or upload your own image and position it in the circle. Review the summary, then **Enter the World**. See [portrait setup and changes after launch](concepts/CampaignWizard.md#2-character-portrait-avatar).
+#### 3. Add the details and launch
+On the custom path, use **Campaign details** on screen 5 to add lore or instructions. Review the summary on screen 6 before selecting **Enter the World**. See [Campaign Wizard](concepts/CampaignWizard.md) for the full walkthrough.
 
-![Campaign Wizard Step 2 Launch Screen](assets/fresh_screenshots/03_wizard_step2_launch.png)
+![Screen 5 of 6: Timeline and Campaign details filled in for a fictional example](assets/paper-2026-12/campaign-details.png)
+
+![Screen 6 of 6: Ready to Launch and the Enter the World button](assets/paper-2026-12/ready-to-launch.png)
 
 #### 4. A turn in play
-Read the scene down to **Your move**, then choose an action or type your own. **Act / Think / God** sits under the message box. Open **⋯ More game actions** for available controls such as Settings, Undo last turn, Share story, Download story and Campaign details.
-
-The image below shows the earlier game-screen layout.
-
-![Earlier gameplay interface and action composer](assets/fresh_screenshots/04_gameplay_turn_composer.png)
+Read the scene down to **Your move**, then choose an action or type your own. **Act**, **Think**, and **God** sit under the message box.
 
 ---
 
 ### Quick guides
 
 #### How to design a campaign
-The wizard asks for a setting / world, era, protagonist, adventure setting and a plot "what-if" — everything else you decide in prose. Say up front how powerful your character is meant to get and what the story should feel like, and paste deep world lore into the **Campaign description prompt** field. Plan an opening scene where something is already happening, and set one to three god-mode rules early. See [CampaignDesign](concepts/CampaignDesign.md).
+The wizard asks for a universe, protagonist, what-if and optional era — everything else you decide in prose. Say up front how powerful your character is meant to get and what the story should feel like, and paste deep world lore into the **Campaign details** field. Plan an opening scene where something is already happening, and set one to three god-mode rules early. See [CampaignDesign](concepts/CampaignDesign.md).
 
 #### How to prompt god mode
 God-mode rules are house rules you write that stay in force for the rest of the campaign, changing how the GM narrates. The ones that work name concrete traits, list specific taboos, and anchor a worldview — `X is/does Y. Avoid Z. Always W.` Type `GOD MODE: <rule>` in the composer, or click the God button first. To get rid of a rule, just ask in plain language: `GOD MODE: forget the rule about companion scaling`. See [GodModePrompting](concepts/GodModePrompting.md).
@@ -104,7 +99,7 @@ The case studies are illustrative, not normative. Any setting, any tone, any pow
 | [GodMode](concepts/GodMode.md) + [GodModePrompting](concepts/GodModePrompting.md) | The pause menu: editing the world directly, and writing rules that stick |
 | [CharacterMode](concepts/CharacterMode.md) + [ThinkMode](concepts/ThinkMode.md) | The composer buttons you use in play (Act, Think, God), and the modes the game picks for you |
 | [SpicyMode](concepts/SpicyMode.md) | The 🌶️ Spicy control in the ⋯ menu, and what it changes |
-| [CampaignDesign](concepts/CampaignDesign.md) + [CampaignWizard](concepts/CampaignWizard.md) | Designing a campaign, the 2-step creation flow |
+| [CampaignDesign](concepts/CampaignDesign.md) + [CampaignWizard](concepts/CampaignWizard.md) | Designing a campaign, the custom campaign setup flow |
 | [DnD5eRules](concepts/DnD5eRules.md) | The D&D 5th Edition rule spine |
 | [Initiative](concepts/Initiative.md) + [CombatVictoryProtocol](concepts/CombatVictoryProtocol.md) + [SmartSkillChecks](concepts/SmartSkillChecks.md) | Combat resolution |
 

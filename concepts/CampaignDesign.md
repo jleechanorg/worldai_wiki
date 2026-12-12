@@ -82,22 +82,13 @@ Tone is the dominant mood of the narration. The system uses your god-mode direct
 
 Mixing two tones that conflict (e.g., comedic + grimdark) leads to confused narration. Pick one primary tone; layer one secondary tone (e.g., stoic + hopeful is fine).
 
-## Step 4 — Write the header: wizard fields and description prompt
+## Step 4 — Set up your story in the wizard
 
-These fields *are* the God Mode header. You fill them in the [CampaignWizard](CampaignWizard.md) — six structured boxes plus one expandable **Campaign description prompt** for anything longer.
+Use [CampaignWizard](CampaignWizard.md) to choose a universe, name your protagonist, and write a what-if. **Timeline & details** has an optional **Timeline / Era** field and a **Campaign details** box. Use that box for the setting of your opening scene, the tone, and any rules or lore. Check the generated title in the **Ready to Launch!** summary and edit it if needed.
 
-### Structured wizard fields
+### Campaign details (long-form world bible)
 
-- **Setting / World**: the franchise or world you want to play in; pick one of the eight suggestions or type your own.
-- **Timeline / Era**: the historical anchor (e.g., *Robert's Rebellion*, *The Clone Wars*).
-- **Favourite Character / Chosen Protagonist**: your protagonist, or blank for an AI-generated hero.
-- **Setting / world for your adventure**: 1–3 sentences on the physical and political environment.
-- **Plot / What-If Direction**: your campaign's main divergence or hook.
-- **Campaign Title**: what the campaign is called on your dashboard — the one box in this set you have to fill in.
-
-### The Campaign description prompt (long-form world bible)
-
-The last section on the custom path, collapsed behind an **Expand** button, is a big text box that takes as much as you want to give it — comfortably more than published bibles like [AristocratReborn](../entities/AristocratReborn.md) (~3,100 words) or [House of the Dragon](../queries/house-of-the-dragon-campaign.md), so length is almost never your constraint. See [CampaignWizard](CampaignWizard.md) for the tested ceiling.
+A few sentences work, or paste a longer campaign bible such as [AristocratReborn](../entities/AristocratReborn.md) or [House of the Dragon](../queries/house-of-the-dragon-campaign.md).
 
 Use it to paste:
 1. **Full world bibles**: faction rosters, pantheons, magic systems, world history.
@@ -113,7 +104,7 @@ Use it to paste:
 
 The system uses this to construct a level-1 Itachi with Sharingan and immediately launches the ANBU arc. See [ItachiGaiden](../entities/ItachiGaiden.md) for a 400+ scene case study.
 
-**Long-form prompt (pasted into the Campaign description prompt)**:
+**Long-form prompt (pasted into Campaign details)**:
 > The Aristocrat V2 campaign used a ~3,100 word world bible: past-life memories, reincarnation mechanics, family genealogies, arcane mathematics, and internal psychological complexes. That depth paid off over 50+ scenes of character study. See [AristocratReborn](../entities/AristocratReborn.md).
 
 ### Recommendation
@@ -270,5 +261,5 @@ Before launching a campaign, ask:
 ## See also
 
 - [GodModePrompting](GodModePrompting.md) — full directive-writing guide.
-- [CampaignWizard](CampaignWizard.md) — the 2-step creation flow.
+- [CampaignWizard](CampaignWizard.md) — the custom campaign setup flow.
 - [CampaignShowcase](../entities/CampaignShowcase.md) — published campaigns illustrating these patterns.

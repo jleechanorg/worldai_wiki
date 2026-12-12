@@ -1,7 +1,7 @@
 ---
 title: HouseOfTheDragonCampaign
 created: 2026-08-04
-updated: 2026-11-02
+updated: 2026-12-12
 type: query
 tags: [wa-campaign, wa-tutorial, wa-character]
 sources: []
@@ -11,7 +11,7 @@ sources: []
 
 A ready-to-play **House of the Dragon** solo campaign for [WorldArchitect.AI](https://worldarchitect.ai). You play a **gender-ambiguous bastard Targaryen** — child of Prince Daemon Targaryen and a dead Targaryen lady — who has just claimed a dragon on the eve of the Dance of the Dragons civil war.
 
-> **The default protagonist is a suggestion, not a requirement.** Want a woman knight sworn to Rhaenyra, a male maester-in-training, a bastard of Aegon II instead of Daemon, a 30-year-old veteran, a non-Targaryen outsider? Write that in field 3, **Favourite Character / Chosen Protagonist**, and the AI Dungeon Master plays it. Gender, age, class, dragon name, parentage, looks and starting loyalties are all yours. See [Customize the character](#customize-the-character) for worked swaps.
+> **The default protagonist is a suggestion, not a requirement.** Want a woman knight sworn to Rhaenyra, a male maester-in-training, a bastard of Aegon II instead of Daemon, a 30-year-old veteran, a non-Targaryen outsider? Write that in **Favourite character** on screen 3, and the AI Dungeon Master plays it. Gender, age, class, dragon name, parentage, looks and starting loyalties are all yours. See [Customize the character](#customize-the-character) for worked swaps.
 
 This page is split into two parts:
 
@@ -29,22 +29,18 @@ If you want the paste-ready bible and step-by-step launch, jump to **Quick Setup
 **Three minutes to launch:**
 
 1. **Sign in** at [worldarchitect.ai](https://worldarchitect.ai) with Google.
-2. **Click "Play a campaign"** on the dashboard — it is the only way into the campaign wizard. On the next screen the campaign type **Play a campaign** is already selected; leave it.
-3. **Fill the seven numbered fields:**
+2. Select **Play a campaign** on **My Campaigns**, then choose **Play a campaign** again in the wizard.
+3. Use the custom path to set up the story:
 
-| # | Field | Paste this |
-|---|---|---|
-| 1 | **Setting / World** | `Game of Thrones / Westeros` — or just click the **Game of Thrones** suggestion chip below the box |
-| 2 | **Timeline / Era** *(optional)* | `The Dance of the Dragons, 129-131 AC` |
-| 3 | **Favourite Character / Chosen Protagonist** | `A 16-year-old dragonrider, gender-ambiguous bastard of Prince Daemon Targaryen, just claimed a young adult she-dragon` *(this is the field you change to make the character yours — see below)* |
-| 4 | **Setting / world for your adventure** | `Westeros on the eve of the Targaryen civil war. Dragonstone, King's Landing, the Riverlands.` |
-| 5 | **Plot / What-If Direction** | `What if Daemon's bastard claimed a dragon on the eve of the Dance?` |
-| 6 | **Campaign Title** | `House of the Dragon — The Bastard's Claim` |
-| 7 | **Campaign description prompt** *(starts collapsed — click **Expand**)* | The whole bible below. Use the copy button in the top-right corner of the grey block to grab all of it. |
+| Screen | What to enter |
+|---|---|
+| **2. Choose universe** | Type `Game of Thrones / Westeros`, or choose **Game of Thrones**. |
+| **3. Favourite character** | `A 16-year-old dragonrider, gender-ambiguous bastard of Prince Daemon Targaryen, just claimed a young adult she-dragon`. Change this to make the character yours. |
+| **4. What-if** | `What if Daemon's bastard claimed a dragon on the eve of the Dance?` |
+| **5. Timeline & details** | Optionally set **Timeline / Era** to `The Dance of the Dragons, 129-131 AC`. Paste the full campaign bible below into **Campaign details**. |
+| **6. Ready to Launch!** | In the summary, set **Title** to `House of the Dragon: The Bastard's Claim`. A portrait is optional. |
 
-Those seven fields are all there is to set — there are no options to tick. Rich narration, D&D 5e mechanical precision and starting companions are always on, and the built-in Celestial Wars/Assiah world belongs to the Dragon Knight starter campaign alone: a campaign you write yourself always uses the world you describe.
-
-**:pencil2: Make the character yours (optional but recommended).** The default text in field 3 is one valid setup; the AI Dungeon Master plays *whatever* you write there. The bible further down is a flexible skeleton that adapts. Examples:
+**:pencil2: Make the character yours (optional but recommended).** The default text on the **Favourite character** screen is one valid setup; the AI Dungeon Master plays *whatever* you write there. The bible further down is a flexible skeleton that adapts. Examples:
 
 - **Pick a gender** — `A 16-year-old she-dragon rider, gender-explicit bastard of Prince Daemon Targaryen, just claimed a young adult she-dragon` or `…they, the elder bastard of…`
 - **Pick an age** — `A 22-year-old dragonrider, just returned from exile, bastard of Prince Daemon Targaryen`
@@ -54,7 +50,7 @@ Those seven fields are all there is to set — there are no options to tick. Ric
 - **Different look** — `pale silver-blonde with a missing eye and burn scars across the left arm`, `copper-skinned and lean, dressed in House Velaryon sea-leather`
 - **Different starting relationship** — `secretly a Green spy pretending to be Black`, `in love with Baela Targaryen`, `hiding the dragon from the entire court`
 
-If you write your own protagonist, the bible below still applies — the dragon-bond, Blood-of-the-Dragon compulsion, family tree, factions, and starting scene all adapt to whoever you describe. Leave field 3 blank and the game generates a random character instead, which costs you the dragon-claim opening.
+If you write your own protagonist, the bible below still applies — the dragon-bond, Blood-of-the-Dragon compulsion, family tree, factions, and starting scene all adapt to whoever you describe. Leave the **Favourite character** field blank and the game generates a random character instead, which costs you the dragon-claim opening.
 
 4. **Click Next → "Enter the World".** The AI Dungeon Master will narrate the **claiming scene** from Section 9 of the bible: black volcanic sand, your dragon screaming, the dragonkeepers fleeing, a window opening in the Sea Tower. You'll then be offered an **A/B/C first decision** (fly to the Sea Tower / touch the dragon's snout first / speak High Valyrian) — pick any of the three and the story begins. Type freely after that; the bible is your context, not a script.
 
@@ -62,7 +58,7 @@ If anything looks wrong, see [Troubleshooting](#troubleshooting).
 
 ### Copy-Paste Bible
 
-Copy the entire block below into the **Campaign description prompt** field, then click **Next** → **Enter the World**.
+Copy the entire block below into the **Campaign details** field, then click **Next** → **Enter the World**.
 
 ```text
 # Campaign Bible: House of the Dragon — The Bastard's Claim
@@ -267,7 +263,7 @@ If you want bigger changes — a new era, a different parent, a new magic system
 > - Start the campaign two years earlier, before the Dance begins
 > - Replace Vhagar's name with Balerion (ancient timeline)
 >
-> Apply only the changes I asked for. Preserve every other section verbatim. Return the full edited campaign bible, ready to paste into the WorldArchitect.AI "Campaign description prompt" field.
+> Apply only the changes I asked for. Preserve every other section verbatim. Return the full edited campaign bible, ready to paste into the WorldArchitect.AI "Campaign details" field.
 
 The 9-section structure is robust to most player-shaped edits. The wizard accepts the full bible (~13,350 characters / ~2,200 words) without truncation.
 
@@ -277,27 +273,13 @@ The Quick Setup above is the minimum. This is the annotated version.
 
 **Sign in.** Go to [worldarchitect.ai](https://worldarchitect.ai) and click **Continue with Google** in the centre of the page. Your dashboard loads.
 
-**Open the wizard.** Click **Play a campaign** on the dashboard. The wizard opens on a two-step indicator: **1 Choose Type → 2 Launch**.
+**Open the wizard.** Choose the custom **Play a campaign** card. Use the values in [Quick Setup](#1-quick-setup). The timeline is optional because the bible already names the era. The **What-if** is the main point where your story departs from canon.
 
-**Leave the campaign type alone.** **Play a campaign** is already selected. The alternative, **Dragon Knight Campaign**, is a built-in starter adventure with its own world.
+**Review and launch.** On **Ready to Launch!**, check the **Title**, **Character**, and **Campaign details** in the summary. Tap a field to edit, then tap outside to save. You can add an optional portrait using **AI generate portrait** or **Upload your own**.
 
-**Fill the seven fields.** Same values as Quick Setup, with notes:
+![Paper wizard ready to launch: the Enter the World button appears below the heading](../assets/paper-2026-12/ready-to-launch.png)
 
-| # | Field | What to type | Notes |
-|---|---|---|---|
-| 1 | **Setting / World** | `Game of Thrones / Westeros` | A row of eight one-click suggestion chips sits under the box (Game of Thrones, Star Wars, Cyberpunk, The Witcher, Middle-earth, Stranger Things, Marvel, Dune); **Game of Thrones** fills this field for you. |
-| 2 | **Timeline / Era** *(optional)* | `The Dance of the Dragons, 129-131 AC` | Pins the era inside the lore. Skipping it costs you nothing here — the bible states the era anyway. |
-| 3 | **Favourite Character / Chosen Protagonist** | `A 16-year-old dragonrider, gender-ambiguous bastard of Prince Daemon Targaryen, just claimed a young adult she-dragon` | **The field you customise to make the character yours.** See [Customize the character](#customize-the-character). Blank means a randomly generated character. |
-| 4 | **Setting / world for your adventure** | `Westeros on the eve of the Targaryen civil war. Dragonstone, King's Landing, the Riverlands.` | Anchors where scenes happen. |
-| 5 | **Plot / What-If Direction** | `What if Daemon's bastard claimed a dragon on the eve of the Dance?` | The wizard recommends naming one thing you'd do differently from canon. This is where the campaign gets its spine. |
-| 6 | **Campaign Title** | `House of the Dragon — The Bastard's Claim` | Anything works; it is just your dashboard label. |
-| 7 | **Campaign description prompt** *(starts collapsed — click **Expand**)* | Paste the entire bible above. | Takes the full ~13,500-character bible without truncation, and far more besides — see [CampaignWizard](../concepts/CampaignWizard.md). |
-
-**Review and launch.** Click **Next** to reach the **🚀 Ready to Launch!** screen. The Campaign Summary shows four rows — **Title**, **Character**, **Setting**, and **Campaign description prompt** (your bible, shortened in the summary but kept in full). Click the pencil on any row to edit it in place. The optional **Character Avatar** section offers **AI generate portrait** or **Upload your own**; skip it if you like.
-
-If everything looks right, click **Enter the World**. The campaign begins with the bible's **Starting Scene** (Section 9 of the bible).
-
-![Step 2 — Ready to Launch! review screen on worldarchitect.ai, showing the campaign summary with the HotD bible pasted into the description field](images/house-of-the-dragon/step2-launch-desktop.png)
+When the summary looks right, choose **Enter the World**. Section 9 of the bible sets up the opening scene.
 
 ### What to expect on your first session
 
@@ -336,11 +318,11 @@ If everything looks right, click **Enter the World**. The campaign begins with t
 
 | Problem | Fix |
 |---|---|
-| "Campaign description prompt" looks empty after pasting | Click the **Expand** toggle above the textbox. The field is collapsed by default. |
+| Campaign details looks empty after pasting | Go back to **Timeline & details** and check that the full bible is in **Campaign details**. |
 | The AI doesn't recognize your dragon | Confirm your dragon's name is in the description field. The AI treats the pasted bible as campaign lore. |
 | You wanted a different gender expression | Use the [Customize the character](#customize-the-character) workflow to set explicit pronouns before pasting. The default is intentionally ambiguous. |
 | The AI doesn't start at the dragon-claim scene | Open with: `I am on a black volcanic beach. My dragon is screaming. Tell me what I see.` — the bible will kick in. |
-| The story drifts into generic fantasy instead of Westeros | Check that field 1 says `Game of Thrones / Westeros` and that the bible actually landed in field 7 — it starts collapsed, so it is easy to click **Next** with an empty box. |
+| The story drifts into generic fantasy instead of Westeros | Check the **Choose universe** value and make sure the bible is in **Campaign details** on screen 5. |
 
 ### Related
 

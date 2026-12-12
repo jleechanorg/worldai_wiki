@@ -1,7 +1,7 @@
 ---
 title: CampaignWizard
 created: 2026-06-19
-updated: 2026-11-03
+updated: 2026-12-12
 type: concept
 tags: [wa-system, wa-campaign, wa-tutorial]
 sources: []
@@ -9,63 +9,30 @@ sources: []
 
 # Campaign Wizard
 
-Everything between "I want to play" and your first scene happens in two screens.
+From **My Campaigns**, select **Play a campaign** to open the wizard. The custom path has six screens in the Paper web interface.
 
-In short: **Choose Your Campaign** is where you pick **Play a campaign** (build your own world) or **Dragon Knight Campaign** (a fixed starter module). **Ready to Launch** is where you add a portrait, edit the summary card, and start Scene 1. The rest of this page covers each field.
+## Choosing your campaign
 
-```
-Step 1: Choose Your Campaign  ──>  Step 2: Ready to Launch!  ──>  Scene 1: Character Review & Opening
-```
+![Paper campaign wizard with the custom and Dragon Knight quickstart cards](../assets/paper-2026-12/choose-campaign.png)
 
-The progress bar labels the two steps **Choose Type** and **Launch**; the footer counts "Step 1 of 2".
+1. **Choose Your Campaign:** select **Play a campaign** to make your own adventure, or **Dragon Knight campaign quickstart** to play as Ser Arion in a ready-made adventure.
+2. **Choose universe:** pick a suggestion or type your own world.
+3. **Favourite character:** name the character you want to play. You can also set their gender here.
+4. **What-if:** describe the change or starting premise you want to explore.
+5. **Timeline & details:** add an optional era and put your lore, background or campaign bible in **Campaign details**.
+6. **Ready to Launch!:** review the campaign summary, adjust the title if needed, and choose **Enter the World**. Adding a portrait is optional.
 
----
+**Campaign details** can be a few sentences or a long campaign bible. Include anything the GM needs to know about the world, character, tone or house rules.
 
-## Step 1 — Choose Your Campaign
+![Timeline and campaign details on screen 5, using an original example](../assets/paper-2026-12/campaign-details.png)
 
-Step 1 collects your world concept, protagonist, and campaign premise.
+## Ready to Launch!
 
-![Campaign Wizard Step 1 with Expanded Campaign Description Prompt](../assets/fresh_screenshots/02_wizard_step1_description_prompt.png)
-
-### Campaign type
-
-Two cards, and **Play a campaign** is selected for you:
-
-- **Play a campaign** — the recommended path for your own story. Build a custom world, universe, and protagonist; a short idea is enough to start.
-- **Dragon Knight Campaign** — the optional quick start: written lore, a prebuilt hero, two companions, and a calibrated opening scene.
-
-> **What Dragon Knight locks.** Picking **Dragon Knight Campaign** makes it a fixed module: the Setting / World, Timeline and Plot fields disappear, and Character ("Ser Arion"), Setting and the Campaign description prompt are filled in for you and greyed out. The Title is pre-filled to "Dragon Knight" but you can still change it. Switch back to **Play a campaign** to edit the rest — anything you had already typed comes back.
-
-### Setting and world inputs (sections 1–6)
-
-- **Setting / World**: Eight one-click suggestions (Game of Thrones, Star Wars, Cyberpunk, The Witcher, Middle-earth, Stranger Things, Marvel, Dune), or type any other franchise or realm you like. These are text suggestions, not pre-built modules.
-- **Timeline / Era (Optional)**: Anchor your story in a specific period (e.g. *Robert's Rebellion*, *The Clone Wars*, *Post-Cataclysm*).
-- **Favourite Character / Chosen Protagonist**: Your character's name and archetype, or leave blank for a randomly generated protagonist.
-- **Setting / world for your adventure**: A few lines on the physical, political, and magical environment.
-- **Plot / What-If Direction**: The central conflict or departure point (e.g. *"What if Ned Stark refused to become Hand of the King?"*).
-- **Campaign Title (Pick anything!)**: The name on your campaign card on the dashboard.
-
-### Campaign description prompt (long-form world bible)
-
-This is the **last** numbered section on Step 1 — section 7 on the **Play a campaign** path — and it starts collapsed, behind an **Expand** button. The heading and **Expand** button remain visible; the text box stays hidden until you open it. Open it and you get a large text box for pasting a whole campaign bible, premise, or set of house rules. (Pick Dragon Knight instead and the Setting / World, Timeline and Plot fields disappear, so the remaining sections renumber and this one arrives read-only.)
-
-- **Capacity**: a 70,118-character bible (~11,000–12,000 words, about 25 pages) has been tested end to end and stored intact. Length is almost never your constraint.
-- **What to paste here**: setting bibles (geography, factions, pantheons, magic systems); character backstory, lineage, equipment, psychology; custom rules, tone constraints, and god-mode style instructions.
-- **Short vs. long**: a 1–3 sentence prompt gives the GM room to invent. A full bible enforces strict canon, complex politics, or a custom rules system.
-
-Click **Next** to proceed to Step 2.
-
----
-
-## Step 2 — Ready to Launch!
-
-Step 2 is your avatar, a summary to check, and the launch button.
-
-![Campaign Wizard Step 2 Launch](../assets/fresh_screenshots/03_wizard_step2_launch.png)
+![Ready to Launch on screen 6 with the Enter the World button](../assets/paper-2026-12/ready-to-launch.png)
 
 ### 1. Enter the World
 
-The **Enter the World** button sits at the top of Step 2, right under the heading — you do not have to scroll to find it. The same button repeats at the bottom of the screen, beside **Previous**. Clicking either one creates your persistent campaign, sets up the rules, and opens Scene 1.
+**Enter the World** is right below the heading. Select it when you're ready to create the campaign.
 
 ### 2. Character portrait avatar
 
@@ -92,10 +59,7 @@ You can add, replace, or remove it after launch. See [Your portrait in the game 
 
 ### 3. Campaign summary card & inline editing
 
-Check your configuration before launching:
-- Shows your Title, Character, Setting, and the first 50 characters of your Campaign description prompt. (Setting / World isn't repeated here.)
-- Each row has a pencil button (**Edit title**, **Edit character**, **Edit setting**, **Edit description**) so you can fix a typo without going back to Step 1.
-- Editing is inline: click the field, click outside it to save, or press **Escape** to cancel.
+For the custom path, the summary shows **Title**, **Character**, and **Campaign details**. Tap a field to edit it, then tap outside to save.
 
 ---
 
@@ -115,7 +79,7 @@ Open **⋯ More game actions** and choose **Campaign details** to revisit your c
 
 ### Your portrait in the game header
 
-**If you skipped the avatar on Step 2**, tap the empty portrait slot in the game header. Choose **AI generate portrait** or **Upload photo**. The AI option lets you edit the character description and choose **Generate portrait**. When your campaign has no portrait, a successful result may save automatically; otherwise review it and choose **Use this portrait** when shown. Confirm that the avatar appears before closing the chooser. Upload opens your device's file picker.
+**If you skipped the avatar on the launch screen**, tap the empty portrait slot in the game header. Choose **AI generate portrait** or **Upload photo**. The AI option lets you edit the character description and choose **Generate portrait**. When your campaign has no portrait, a successful result may save automatically; otherwise review it and choose **Use this portrait** when shown. Confirm that the avatar appears before closing the chooser. Upload opens your device's file picker.
 
 **If you already have a portrait**, tap it to open its photo-management card:
 
@@ -129,9 +93,9 @@ Close the modal with its **×**, by clicking the dimmed backdrop, or by pressing
 
 ## Player tips
 
-- **Use the description prompt.** Have a homebrew world or a novel concept? Paste your notes straight into it — that is what it is for.
+- **Use Campaign details.** Have a homebrew world or a novel concept? Paste your notes straight into it — that is what it is for.
 - **Pick one tone.** Slapstick comedy plus grimdark survival in the same prompt produces confused narration. Name a primary tone and stick to it.
-- **Fix typos on Step 2.** Use the pencil buttons on the summary card instead of going back.
-- **Want to customise Dragon Knight?** Only the Title and the Step 2 avatar (Ser Arion's portrait loads by default, and you can replace it). Every other field is locked — start from **Play a campaign** and describe the world you want instead.
+- **Fix typos on the launch screen.** Use the pencil buttons on the summary card instead of going back.
+- **Want a different world or hero?** Choose the custom **Play a campaign** path instead of the quickstart.
 
 See [CharacterCreation](CharacterCreation.md), [CampaignDesign](CampaignDesign.md), [GodModePrompting](GodModePrompting.md), and [How to Play](../queries/how-to-play-worldai.md).
