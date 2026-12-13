@@ -1,6 +1,13 @@
-# WorldArchitect.AI Wiki
+# WorldAI Player Guide
 
-> The player-facing guide to [WorldArchitect.AI](https://worldarchitect.ai) ([iPhone/iPad beta on TestFlight](https://testflight.apple.com/join/WRc9S63q)) — a D&D 5e game that runs in your browser. The game rolls the dice, the world remembers what you did, and the house rules are yours to write.
+> The player guide to [WorldAI](https://worldrpg.ai), an AI role-playing game built on D&D 5e. Choose actions or write your own; the game rolls the dice, tracks your campaign, and follows the rules you set.
+
+## Choose how to play
+
+- **Desktop or Android** — Open [worldrpg.ai](https://worldrpg.ai). If the page offers guest play, you can start in your browser without an account. Otherwise, sign in with Google or email.
+- **iPhone or iPad** — Download [WorldAI: Story RPG](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214) for free. You can start your first story before signing in. Sign in to save your progress.
+
+A shared story may open in campaign setup. If you play as a guest, sign in from the same browser to keep your story and continue past the displayed turn limit. Clearing site data or closing a private tab can cost you access.
 
 ## Quick start: What to do
 
@@ -8,7 +15,7 @@
 Dashboard  ──>  Step 1: Choose Your Campaign  ──>  Step 2: Ready to Launch  ──>  Turn loop (Act / Think / God)
 ```
 
-1. **Open your dashboard**: sign in at [worldarchitect.ai](https://worldarchitect.ai) or the [iPhone/iPad beta on TestFlight](https://testflight.apple.com/join/WRc9S63q) (Continue with Google) to pick up a campaign or start a new one.
+1. **Enter WorldAI** using one of the options above, then open **Play a campaign**.
 2. **Fill in the 2-step wizard**:
    - **Step 1 — Choose Your Campaign**: choose **Play a campaign** to build your own world and character. **Dragon Knight** is the optional ready-made quick start. On the custom path, fill in **Setting / World** — one-click suggestions for Game of Thrones, Star Wars, Cyberpunk, The Witcher, Middle-earth, Stranger Things, Marvel and Dune, or type any setting you like — then era, protagonist, adventure setting, and a plot "what-if".
    - **Campaign description prompt**: the last section of step 1 (section 7 on the custom path) starts collapsed — click **Expand** to open it, then paste a full campaign bible, world lore, faction rules, or premise. A 70,000-character document has been tested and stored intact.
@@ -20,7 +27,7 @@ Dashboard  ──>  Step 1: Choose Your Campaign  ──>  Step 2: Ready to Laun
      - **Act** (the default): what you type is what your character does and says. The story advances.
      - **Think**: the story pauses while you weigh options with the GM. No time passes, no actions are taken.
      - **God**: administrative control — edit stats, spawn items, teleport, fix mistakes, set persistent narration rules. The world is frozen and the story does not advance.
-4. **Know your limits**: the default story-turn allowance is **100 turns in a rolling 24-hour window and 50 in a rolling 5-hour window**. Your account or environment may have different limits; use the allowance and reset information shown in the app. Campaign creation and God-mode actions have separate limits. Adding your own model API key can change the applicable allowance, but does not guarantee a particular ceiling. Open **⋯ More game actions → Settings** for the model and key options available to you. See [usage limits and settings](queries/how-to-play-worldai.md).
+4. **Know your limits**: for a signed-in account using the built-in AI, the default story allowance is **100 turns in a rolling 24-hour window and 50 in a rolling 5-hour window**. Limits can vary by account and provider; use the allowance and reset shown in the app. Campaign creation and God-mode actions use separate limits. Your own model API key can change your allowance. See [usage limits and settings](queries/how-to-play-worldai.md).
 
 ---
 
@@ -64,9 +71,9 @@ God-mode rules are house rules you write that stay in force for the rest of the 
 
 ## What the game is
 
-WorldArchitect.AI is a tabletop-style RPG that runs in your browser. The system runs the rules — initiative, dice, HP, spells, faction combat — and an AI narrates the world around your choices. You steer it two ways: **in-character actions**, and **God mode**, a pause menu where you edit the world directly (stats, gold, items, NPCs, the clock) and set standing rules for how the GM should narrate. Campaigns run from a few scenes to several hundred, from a village squabble to multiverse-spanning stakes, solo or with a party or at the head of a faction.
+WorldAI is a tabletop-style RPG built on D&D 5e that runs in a browser and as an iPhone/iPad app. The system runs the rules — initiative, dice, HP, spells, faction combat — while an AI narrates the world around your choices. You steer it two ways: **in-character actions**, and **God mode**, a pause menu where you edit the world directly (stats, gold, items, NPCs, the clock) and set standing rules for how the GM should narrate. Campaigns run from a few scenes to several hundred, from a village dispute to multiverse-spanning stakes, solo or with a party or at the head of a faction.
 
-This wiki is the player manual. It assumes you've signed up at [worldarchitect.ai](https://worldarchitect.ai) ([iPhone/iPad beta on TestFlight](https://testflight.apple.com/join/WRc9S63q)) and want to know what to do next. The table of contents below groups the pages by topic; [index.md](index.md) lists every page with a one-line summary.
+This wiki is the player guide for WorldAI. [How to play](queries/how-to-play-worldai.md) covers browser and app entry options. The table of contents below groups pages by topic; [index.md](index.md) lists every page with a one-line summary.
 
 The case studies are illustrative, not normative. Any setting, any tone, any power level works; the wiki's recommendations are patterns, so take the ones that fit your campaign.
 
@@ -78,7 +85,7 @@ The case studies are illustrative, not normative. Any setting, any tone, any pow
 
 | If you want to… | Read |
 |---|---|
-| Understand what the game is | [What is WorldArchitect.AI?](entities/WorldArchitect.md) |
+| Understand what the game is | [What is WorldAI?](entities/WorldArchitect.md) |
 | Play your first session | [How to play — first 30 minutes](queries/how-to-play-worldai.md) |
 | Plan a campaign before launching | [How to design a campaign](concepts/CampaignDesign.md) |
 | Start from a finished campaign bible | [House of the Dragon campaign](queries/house-of-the-dragon-campaign.md) |
@@ -142,7 +149,7 @@ The case studies are illustrative, not normative. Any setting, any tone, any pow
 
 If this is your first time, read these four pages in order and skip the rest:
 
-1. **[What is WorldArchitect.AI?](entities/WorldArchitect.md)** — what the game does and doesn't do.
+1. **[What is WorldAI?](entities/WorldArchitect.md)** — what the game does and doesn't do.
 2. **[How to play](queries/how-to-play-worldai.md)** — sign up, run the wizard, take your first action.
 3. **[How to design a campaign](concepts/CampaignDesign.md)** — pick a setting, write a god-mode header, plan your arc.
 4. **[How to prompt god mode](concepts/GodModePrompting.md)** — write rules that change how the narration sounds.

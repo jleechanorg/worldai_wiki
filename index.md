@@ -1,13 +1,13 @@
 # Wiki Index
 
 > Every page in the wiki, listed by type with a one-line summary. Start here when you're looking for something.
-> Last updated: 2026-11-03 | Total pages: 59
+> Last updated: 2026-12-12 | Total pages: 59
 
 ## Start here
 
 - [WorldAI Mini source](worldai-mini/README.md) — Client and standalone MCP backend for Mini adventures.
 
-- [What is WorldArchitect.AI?](entities/WorldArchitect.md)
+- [What is WorldAI?](entities/WorldArchitect.md) — web and iPhone/iPad entry options, saving, and platform access.
 - [How to play](queries/how-to-play-worldai.md)
 - [How to design a campaign](concepts/CampaignDesign.md)
 - [How to prompt god mode](concepts/GodModePrompting.md)
@@ -25,7 +25,7 @@
 - [FactionBattleSim](entities/FactionBattleSim.md) — How faction-vs-faction battles are resolved.
 - [FactionIntel](entities/FactionIntel.md) — Spying, informants, and what you learn about rivals.
 - [GOD_MODE_RESPONSE](entities/GOD_MODE_RESPONSE.md) — What a God-mode turn sends back.
-- [WorldArchitect](entities/WorldArchitect.md) — The game itself.
+- [WorldAI](entities/WorldArchitect.md) — What the game does and how to access it.
 
 ### Published-campaign case studies
 

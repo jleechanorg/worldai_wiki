@@ -1,7 +1,7 @@
 ---
 title: HowToPlay
 created: 2026-06-19
-updated: 2026-11-02
+updated: 2026-12-12
 type: query
 tags: [wa-tutorial, wa-faq]
 sources: []
@@ -24,24 +24,25 @@ screenshots:
   - queries/images/how-to-play-worldai/step6-modes-act-think-god-mobile.png
 ---
 
-# How to Play WorldArchitect.AI
+# How to Play WorldAI
 
 Your first 30 minutes with the game, step by step.
 
-**The short version:** sign in, click **Play a campaign**, choose the custom path, describe the world and character you want, add an optional portrait, and **Enter the World**. You do not need to know the rules before playing. **Dragon Knight Campaign** is the ready-made quick start if you want to skip designing a world.
+**The short version:** enter through the browser or iPhone/iPad app, then start **Play a campaign** or choose the ready-made **Dragon Knight Campaign**. Follow the entry steps below to see when sign-in is required.
 
 The Dragon Knight screenshots are real captures from a playthrough and show an earlier interface; the custom-world screenshot shows an example setup. The Game of Thrones wizard and play screenshots show the present interface. Use the written steps for the current labels and controls. See [Screenshot provenance](#screenshot-provenance) for dates and viewports.
 
 ## Before you start
 
-You'll need a web browser and a Google account. That's it — playing includes a daily turn allowance. If you pick Dragon Knight, you don't even need an idea for a setting.
+Use a browser at [worldrpg.ai](https://worldrpg.ai) on desktop or Android. If the page shows the guest option, play in that browser up to its displayed limit and sign in there to keep the story. Clearing site data or closing private browsing can make an unsigned story inaccessible. If no guest start appears, choose Google or email before play. The free [iPhone/iPad app](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214) lets you start a first story before sign-in; sign in to save and continue later. **Dragon Knight Campaign** is the ready-made quick start if you don't have a setting in mind.
 
-## Step 1 — Sign in
+## Step 1 — Enter WorldAI
 
-1. Go to [worldarchitect.ai](https://worldarchitect.ai) ([iPhone/iPad beta on TestFlight](https://testflight.apple.com/join/WRc9S63q)).
-2. Click **Continue with Google**. (On preview and development environments, direct OpenRouter sign-in with account credits is also available).
+1. On desktop or Android, go to [worldrpg.ai](https://worldrpg.ai). On iPhone or iPad, download the [WorldAI app](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214).
+2. In the browser, use the guest option if the page offers it. Otherwise choose **Continue with Google** or **Use email instead**. Preview and development versions may show other options.
+3. In the iPhone/iPad app, start your first story before signing in. Sign in to save your progress.
 
-You'll land on your **My Campaigns** dashboard. Every session starts here: launch new campaigns, search your history, pick up where you left off.
+After signing in, you'll land on **My Campaigns**. From there, launch a campaign, search your history, or pick up where you left off. A guest start may take you straight to setup.
 
 ![My Campaigns dashboard — empty state, with the new-campaign button in the top-right. This capture is from an earlier build where that button read "Start New Campaign"](images/how-to-play-worldai/step1-dashboard-desktop.png)
 
@@ -223,7 +224,7 @@ Ask the GM directly: "What should I do next?" or "What are my options?" You'll u
 That's the game. High variance is part of D&D. Plan around it: have backup options, build for advantage, bring healing.
 
 ### "It says I've hit my turn limit"
-The default story-turn allowance is **100 turns in a rolling 24-hour window**, with a separate **50-turn limit in a rolling 5-hour window**. These are rolling windows, not a midnight reset. Your account or chosen provider may have different limits; use the allowance and reset message shown by the game. God Mode and campaign creation have separate allowances. Wait for the displayed reset, or check **⋯ More game actions → Settings** for available provider options; never share an API key in a public post.
+For a signed-in account using the built-in AI, the default story-turn allowance is **100 turns in a rolling 24-hour window**, with a separate **50-turn limit in a rolling 5-hour window**. These are rolling windows, not a midnight reset. Account or provider settings can change the limit; use the allowance and reset message shown by the game. God Mode and campaign creation have separate allowances. Wait for the displayed reset, or check **⋯ More game actions → Settings** for available provider options; never share an API key in a public post.
 
 ## After your first session
 
@@ -248,3 +249,8 @@ The session is real. Every line of narration in the pictures was written by the 
 The custom-world setup image reused from the wiki's existing screenshot assets shows an earlier interface. Its capture date is not established here; it illustrates the fields, not current portrait behavior.
 
 The seven Game of Thrones screenshots were captured **2026-11-02** in a 430×932 browser viewport (shown at 2× resolution) from a custom campaign. The two wizard screenshots show fields that were filled in but not submitted. The Character Creation Review, story, and choices screenshots show a played campaign at Scene 3. The scene-illustration screenshot is a cropped capture, and the Act / Think / God screenshot stacks three crops of the message box, one per mode. The portrait screenshot is an iPhone capture of the same campaign from 2026-10-27.
+
+## Sources
+
+- [WorldAI: Story RPG on the App Store](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214) — platform, price, and first-story-before-sign-in notes, checked 2026-12-12.
+- [WorldAI web app](https://worldrpg.ai) — current browser entry and sign-in path, checked 2026-12-12.
