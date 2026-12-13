@@ -60,7 +60,7 @@ For a custom story, choosing the first card takes you to screen 2. Use **Next** 
 2. **Choose universe**. Pick a suggested world or type your own.
 3. **Favourite character**. Describe who you want to play.
 4. **What-if**. Describe the change or conflict you want to explore.
-5. **Timeline & details**. Choose when the story begins. Open the optional campaign details to add background, tone or house rules.
+5. **Timeline & details**. Choose when the story begins. Use **Campaign details (optional)** to add background, tone or house rules.
 6. **Ready to Launch!** Review the generated title and summary, make any edits, then choose **Enter the World**.
 
 For example: *A young courier in a floating city discovers that the royal mail contains memories stolen from its citizens. I want mystery, unlikely friendships, and choices that change the city.*
@@ -92,11 +92,11 @@ You can skip this and add a portrait later by tapping the avatar slot in the gam
 
 ![Campaign Wizard — Step 2, Ready to Launch, scrolled down to the optional Character Avatar uploader and the Campaign Summary card. Padlocks mark the rows Dragon Knight fills in for you](images/how-to-play-worldai/step3-wizard-launch-desktop.png)
 
-For a custom story, use **Campaign details (optional)** on screen 5 to add a few sentences about the world or paste a longer backstory.
+For a custom story, use **Campaign details (optional)** on screen 5 to add a few sentences about the world or paste a longer backstory. See [CampaignDesign](../concepts/CampaignDesign.md).
 
 ## Step 4 — Create your character
 
-On Dragon Knight your character is already built: **Ser Arion**, Lvl 1 Paladin, STR 16 / CON 14 / CHA 16, 12 HP. The GM shows you the sheet and offers three choices:
+The Dragon Knight example below uses the male preset, **Ser Arion**, a level 1 Paladin with STR 16, CON 14, CHA 16 and 12 HP. You can also choose **Ser Aria** or customize your knight. Follow the character sheet and choices shown for your selection. In this playthrough the GM offered three choices:
 
 1. **Finish Character Creation and Start Game** — accept the build and begin the mission.
 2. **Edit Character** — change stats, skills, or equipment before you start.
@@ -106,7 +106,7 @@ As on every turn, you can also ignore all three and type your own action instead
 
 On a custom campaign with no character, the GM instead offers three ways to build one: **AI Generated**, **Standard D&D** (step-by-step), or **Custom Class**.
 
-For the Dragon Knight quick start, accept the pre-filled character with **Finish Character Creation and Start Game**, or edit it first.
+For the Ser Arion example, accept the pre-filled character with **Finish Character Creation and Start Game**, or edit it first.
 
 In a custom campaign where your description already names a character, the GM opens with a **Character Creation Review** for the character built from your description. Choose **Finish Character Creation and Start Game** to accept it, or **Edit Character** to change it first.
 
