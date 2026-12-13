@@ -1,7 +1,7 @@
 ---
 title: CampaignWizard
 created: 2026-06-19
-updated: 2026-11-03
+updated: 2026-12-12
 type: concept
 tags: [wa-system, wa-campaign, wa-tutorial]
 sources: []
@@ -9,7 +9,7 @@ sources: []
 
 # Campaign Wizard
 
-Everything between "I want to play" and your first scene happens in two screens.
+> **Earlier interface.** This page documents the older two-step wizard. For the six-screen custom setup and the shorter Dragon Knight path, follow [How to play WorldAI](../queries/how-to-play-worldai.md).
 
 In short: **Choose Your Campaign** is where you pick **Play a campaign** (build your own world) or **Dragon Knight Campaign** (a fixed starter module). **Ready to Launch** is where you add a portrait, edit the summary card, and start Scene 1. The rest of this page covers each field.
 

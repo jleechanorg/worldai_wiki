@@ -42,7 +42,7 @@ Real player-run campaigns, written up to show how the system handles a particula
 - [AdvantageDisadvantage](concepts/AdvantageDisadvantage.md) — Roll twice, take the higher or the lower.
 - [ASI](concepts/ASI.md) — Ability Score Improvement vs a feat at level-up.
 - [CampaignDesign](concepts/CampaignDesign.md) — The long guide to planning a campaign before you launch it.
-- [CampaignWizard](concepts/CampaignWizard.md) — The 2-step campaign creation flow.
+- [CampaignWizard](concepts/CampaignWizard.md) — Earlier two-step interface. For current setup, see [How to play](queries/how-to-play-worldai.md).
 - [CharacterCreation](concepts/CharacterCreation.md) — Letting the GM build your character, or building it yourself.
 - [CharacterMode](concepts/CharacterMode.md) — The default composer button, and the modes the game switches to on its own.
 - [Combat](concepts/Combat.md) — How a fight runs, start to finish.
