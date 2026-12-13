@@ -88,11 +88,11 @@ Before launching, you can add an optional character portrait:
 
 You can skip this and add a portrait later by tapping the avatar slot in the game header. An existing portrait also offers **AI Portrait**, **Change Photo**, and **Remove**. See [the full portrait guide](../concepts/CampaignWizard.md#2-character-portrait-avatar).
 
-![Current mobile Ready to Launch: AI generate portrait selected, a generated portrait, and the editable Character description](images/how-to-play-worldai/step3-avatar-portrait-mobile.jpg)
+![Mobile Ready to Launch: AI generate portrait selected, a generated portrait, and the editable Character description](images/how-to-play-worldai/step3-avatar-portrait-mobile.jpg)
 
 ![Campaign Wizard — Step 2, Ready to Launch, scrolled down to the optional Character Avatar uploader and the Campaign Summary card. Padlocks mark the rows Dragon Knight fills in for you](images/how-to-play-worldai/step3-wizard-launch-desktop.png)
 
-Going custom instead? Write 1-3 sentences in the **Setting / world for your adventure** field, or open the **Campaign description prompt** (the last field, behind an **Expand** button) and paste a whole world bible — length is almost never your constraint. See [CampaignDesign](../concepts/CampaignDesign.md).
+For a custom story, use **Campaign details (optional)** on screen 5 to add a few sentences about the world or paste a longer backstory.
 
 ## Step 4 — Create your character
 
