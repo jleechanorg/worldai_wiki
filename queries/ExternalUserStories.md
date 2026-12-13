@@ -144,11 +144,11 @@ without a reload.
 **⋯ More game actions**. The theme is applied before the first paint, so you never see a flash of the wrong one. Your
 choice is remembered in the browser and synced through your account settings.
 
-**Getting started and finding things again.** Every new campaign goes through
-the same two-screen wizard — **Choose Your Campaign**, then **Ready to
-Launch!** — reached from the dashboard's **Play a campaign** button. The first
-screen collects your setting / world, era, character, adventure setting, plot, and title; the
-second shows you what you picked and hands you an **Enter the World** button.
+**Getting started and finding things again.** From the dashboard,
+choose **Play a campaign** to open setup. The six-screen custom path covers
+campaign type, universe, character, what-if, timeline and details, then a
+final review. Select **Enter the World** to begin. Dragon Knight has a
+shorter path where you choose a knight and enter the world.
 Your character is reviewed in the opening scene, after launch, not inside the
 wizard (see [CampaignWizard](../concepts/CampaignWizard.md)). Once you have a
 shelf full of campaigns, the dashboard has a **Search campaigns…** box that
@@ -326,9 +326,9 @@ not. A **Confirm & Share** button then mints the link. Anything already recorded
 on the campaign is kept as it stands.
 
 **What the person you sent it to sees.** The link opens a public preview page
-without requiring sign-in. It shows your world's title, setting, a **📜 Read
-world overview** panel, a credit footer, and **Play now in your browser**. That
-button may open a prefilled campaign wizard rather than a playable scene; the
+without requiring sign-in. Look for **Play now in your browser**. If the
+campaign has a description, open **Read full world overview** to see more. The **Play now**
+button may open a prefilled campaign wizard. The
 player can edit the title, character, setting, and description there. Follow the
 entry options shown on the next page. A guest start, if offered, follows the
 browser limits above. The new campaign stays separate from yours; nothing the

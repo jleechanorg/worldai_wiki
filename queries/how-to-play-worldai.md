@@ -30,7 +30,7 @@ Your first 30 minutes with the game, step by step.
 
 **The short version:** enter through the browser or iPhone/iPad app, then start **Play a campaign** or choose the ready-made **Dragon Knight Campaign**. Follow the entry steps below to see when sign-in is required.
 
-The Dragon Knight screenshots are real captures from a playthrough and show an earlier interface; the custom-world screenshot shows an example setup. The Game of Thrones wizard and play screenshots show the present interface. Use the written steps for the current labels and controls. See [Screenshot provenance](#screenshot-provenance) for dates and viewports.
+The screenshots show earlier layouts. Use the written instructions for the six-screen custom wizard. Shared links may skip the campaign choice and prefill details.
 
 ## Before you start
 
@@ -48,36 +48,30 @@ After signing in, you'll land on **My Campaigns**. From there, launch a campaign
 
 ## Step 2 — Open the Campaign Wizard
 
-From the dashboard, click the 📜 **Play a campaign** button in the top-right. That opens the [CampaignWizard](../concepts/CampaignWizard.md): two screens, **Choose Your Campaign** then **Ready to Launch!**.
+On the dashboard, choose **Play a campaign** to open the [Campaign Wizard](../concepts/CampaignWizard.md). If a shared link has already opened setup, check the details it filled in for you.
 
 ## Step 3 — Pick a campaign
 
-Screen one offers two cards:
+On **Choose Your Campaign**, pick **Play a campaign** to create your own story or **Dragon Knight** for a ready-made adventure.
 
-- **Play a campaign** — the custom path. You describe your own world: the **Setting / World** field takes anything you type (Naruto, Baldur's Gate 3, your own setting) and offers eight one-click suggestions, none of which come with pre-written lore.
-- **Dragon Knight Campaign** — the one ready-made module. Full lore, a pre-built hero (Ser Arion, level 1 Paladin), two companions, and a tuned opening scene.
+For a custom story, choosing the first card takes you to screen 2. Use **Next** to move through the remaining questions.
 
-> **A naming trap:** the dashboard button you just clicked and the first card here are both called **Play a campaign**. They are not the same thing — the button opens the wizard, the card chooses the custom path.
-
-**Start with your own story:** keep **Play a campaign** selected. Choose a familiar universe or invent one, then fill in:
-
-1. **Setting / World** — an existing fictional world or your own idea.
-2. **Timeline / Era** — when the story happens; optional.
-3. **Favourite Character / Chosen Protagonist** — who you want to play, or leave it blank for a generated protagonist.
-4. **Setting / world for your adventure** — where you begin and what the world feels like.
-5. **Plot / What-If Direction** — what you want to explore or change.
-6. **Campaign Title** — a name you will recognize on the dashboard.
-7. **Campaign description prompt** — open **Expand** for optional backstory, world lore, tone, or house rules. A few sentences work; a full world bible is optional.
+1. **Choose Your Campaign**. Select **Play a campaign**.
+2. **Choose universe**. Pick a suggested world or type your own.
+3. **Favourite character**. Describe who you want to play.
+4. **What-if**. Describe the change or conflict you want to explore.
+5. **Timeline & details**. Choose when the story begins. Open the optional campaign details to add background, tone or house rules.
+6. **Ready to Launch!** Review the generated title and summary, make any edits, then choose **Enter the World**.
 
 For example: *A young courier in a floating city discovers that the royal mail contains memories stolen from its citizens. I want mystery, unlikely friendships, and choices that change the city.*
 
 ![Custom campaign fields and expanded description prompt, shown in an earlier interface](../assets/fresh_screenshots/02_wizard_step1_description_prompt.png)
 
-![Current mobile wizard: keep Play a campaign selected, then fill in Setting / World, Timeline / Era, and the character](images/how-to-play-worldai/step3-custom-wizard-setting-mobile.png)
+![Earlier mobile wizard showing setting, timeline and character](images/how-to-play-worldai/step3-custom-wizard-setting-mobile.png)
 
-![Current mobile wizard, further down: protagonist, plot / what-if, and campaign title filled in, with Next at the bottom](images/how-to-play-worldai/step3-custom-wizard-plot-mobile.png)
+![Earlier mobile wizard showing protagonist, plot and campaign title](images/how-to-play-worldai/step3-custom-wizard-plot-mobile.png)
 
-**Want a quick start instead?** Choose **Dragon Knight Campaign**. It fills in the world and Ser Arion's character for you. The screenshots below show that optional path.
+**Want a quick start instead?** Choose **Dragon Knight**, pick your knight and select **Enter world**. The screenshots below show an earlier version of the quick start.
 
 ![Campaign Wizard — Step 1, Choose Your Campaign, captured after clicking the Dragon Knight Campaign card (yellow border), with title "Dragon Knight" and character "Ser Arion" filled in. In this earlier build Dragon Knight was the first card and the custom card read "Custom Campaign"](images/how-to-play-worldai/step2-wizard-setting-desktop.png)
 
@@ -85,7 +79,7 @@ For example: *A young courier in a floating city discovers that the royal mail c
 
 ![Campaign Wizard mobile — Step 1, after clicking the Dragon Knight card](images/how-to-play-worldai/step2-wizard-setting-mobile.png)
 
-Click **Next** and the wizard moves to screen two, **Ready to Launch!** Check the summary, then click **Enter the World** — it sits right under the heading, and again at the bottom next to **Previous**.
+**Portraits for custom stories**
 
 Before launching, you can add an optional character portrait:
 
