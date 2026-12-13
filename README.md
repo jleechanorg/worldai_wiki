@@ -4,8 +4,8 @@
 
 ## Choose how to play
 
-- **Desktop or Android** — Open [worldrpg.ai](https://worldrpg.ai). If the page offers guest play, you can start in your browser without an account. Otherwise, sign in with Google or email.
-- **iPhone or iPad** — Download [WorldAI: Story RPG](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214) for free. You can start your first story before signing in. Sign in to save your progress.
+- **Desktop or Android** — Open [worldrpg.ai](https://worldrpg.ai). If the page offers guest play, you can start in your browser without an account. Otherwise, use one of the sign-in options shown.
+- **iPhone or iPad** — Download [WorldAI: Story RPG](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214) for free. Choose a guest start if offered, or sign in to play. Follow the save prompts to keep your progress.
 
 A shared story may open in campaign setup. If you play as a guest, sign in from the same browser and choose **Save campaign and continue** when prompted to keep your story. Clearing site data or closing a private tab can cost you access.
 

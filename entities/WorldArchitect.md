@@ -9,9 +9,9 @@ sources: []
 
 # WorldAI
 
-WorldAI is an AI Game Master for tabletop role-playing, built on D&D 5th Edition rules. You describe what your character does; it narrates what happens, tracks your character sheet, rolls the dice, and remembers the campaign. Browser play is at [worldrpg.ai](https://worldrpg.ai); follow the entry options shown there. Signed-in campaigns save to your account so you can return from another device. The iPhone/iPad app offers a first story before sign-in; sign in to save progress. See [HowToPlay](../queries/how-to-play-worldai.md) for browser guest limits, signed-in play, and platform steps.
+WorldAI is an AI Game Master for tabletop role-playing, built on D&D 5th Edition rules. You describe what your character does; it narrates what happens, tracks your character sheet, rolls the dice, and remembers the campaign. Browser play is at [worldrpg.ai](https://worldrpg.ai); follow the entry options shown there. Signed-in campaigns save to your account so you can return from another device. See [HowToPlay](../queries/how-to-play-worldai.md) for browser guest limits, signed-in play, and platform steps.
 
-The [iPhone/iPad app is free to download](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214). Start a first story before signing in; sign in to save your progress. The app shows the active allowance and reset. On Android, use the browser version.
+The [iPhone/iPad app is free to download](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214). Use guest play if offered, or sign in to start. Follow the save prompts to keep your progress. The app shows the active allowance and reset. On Android, use the browser version.
 
 ## What you get
 

@@ -34,13 +34,13 @@ The Dragon Knight screenshots are real captures from a playthrough and show an e
 
 ## Before you start
 
-Use a browser at [worldrpg.ai](https://worldrpg.ai) on desktop or Android. If the page shows the guest option, play in that browser up to its displayed limit and sign in there to keep the story. Choose **Save campaign and continue** when prompted. Clearing site data or closing private browsing can make an unsigned story inaccessible. If no guest start appears, choose Google or email before play. The free [iPhone/iPad app](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214) lets you start a first story before sign-in; sign in to save and continue later. **Dragon Knight Campaign** is the ready-made quick start if you don't have a setting in mind.
+Use a browser at [worldrpg.ai](https://worldrpg.ai) on desktop or Android. If the page shows the guest option, play in that browser up to its displayed limit and sign in there to keep the story. Choose **Save campaign and continue** when prompted. Clearing site data or closing private browsing can make an unsigned story inaccessible. If no guest start appears, choose an available sign-in method before play. The free [iPhone/iPad app](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214) shows the available ways to start. **Dragon Knight Campaign** is the ready-made quick start if you don't have a setting in mind.
 
 ## Step 1 — Enter WorldAI
 
 1. On desktop or Android, go to [worldrpg.ai](https://worldrpg.ai). On iPhone or iPad, download the [WorldAI app](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214).
-2. In the browser, use the guest option if the page offers it. Otherwise choose **Continue with Google** or **Use email instead**. Preview and development versions may show other options.
-3. In the iPhone/iPad app, start your first story before signing in. Sign in to save your progress.
+2. In the browser, use the guest option if the page offers it. Otherwise choose an available sign-in method. Preview and development versions may show other options.
+3. In the iPhone/iPad app, start as a guest if offered, or sign in before playing. Follow the save prompts to keep your progress.
 
 After signing in, you'll land on **My Campaigns**. From there, launch a campaign, search your history, or pick up where you left off. A guest start may take you straight to setup.
 

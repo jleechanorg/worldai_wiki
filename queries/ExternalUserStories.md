@@ -24,9 +24,9 @@ on desktop or Android, use the guest option if it appears. A guest
 story is tied to that browser. The page shows the turn limit. Sign in from that
 browser and follow the prompts to save it to your account. Clearing site data or closing a private
 browsing session can make it inaccessible. If the page does not offer a guest
-start, choose **Continue with Google** or **Use email instead** before playing.
+start, choose an available sign-in method before playing.
 
-**Start on iPhone or iPad.** Download the free [WorldAI: Story RPG app](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214), start your first story before sign-in, and sign in to save progress.
+**Start on iPhone or iPad.** Download the free [WorldAI: Story RPG app](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214). Start as a guest if offered, or sign in before playing. Follow the save prompts to keep your story.
 
 **OpenRouter sign-in.** Direct **Sign in with OpenRouter** is available on preview
 and development deployments. Signing in with OpenRouter
