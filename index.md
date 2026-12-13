@@ -1,13 +1,13 @@
 # Wiki Index
 
 > Every page in the wiki, listed by type with a one-line summary. Start here when you're looking for something.
-> Last updated: 2026-11-03 | Total pages: 59
+> Last updated: 2026-12-12 | Total pages: 59
 
 ## Start here
 
 - [WorldAI Mini source](worldai-mini/README.md) — Client and standalone MCP backend for Mini adventures.
 
-- [What is WorldArchitect.AI?](entities/WorldArchitect.md)
+- [What is WorldAI?](entities/WorldArchitect.md) — web and iPhone/iPad entry options, saving, and platform access.
 - [How to play](queries/how-to-play-worldai.md)
 - [How to design a campaign](concepts/CampaignDesign.md)
 - [How to prompt god mode](concepts/GodModePrompting.md)
@@ -25,7 +25,7 @@
 - [FactionBattleSim](entities/FactionBattleSim.md) — How faction-vs-faction battles are resolved.
 - [FactionIntel](entities/FactionIntel.md) — Spying, informants, and what you learn about rivals.
 - [GOD_MODE_RESPONSE](entities/GOD_MODE_RESPONSE.md) — What a God-mode turn sends back.
-- [WorldArchitect](entities/WorldArchitect.md) — The game itself.
+- [WorldAI](entities/WorldArchitect.md) — What the game does and how to access it.
 
 ### Published-campaign case studies
 
@@ -42,7 +42,7 @@ Real player-run campaigns, written up to show how the system handles a particula
 - [AdvantageDisadvantage](concepts/AdvantageDisadvantage.md) — Roll twice, take the higher or the lower.
 - [ASI](concepts/ASI.md) — Ability Score Improvement vs a feat at level-up.
 - [CampaignDesign](concepts/CampaignDesign.md) — The long guide to planning a campaign before you launch it.
-- [CampaignWizard](concepts/CampaignWizard.md) — The 2-step campaign creation flow.
+- [CampaignWizard](concepts/CampaignWizard.md) — Earlier two-step interface. For current setup, see [How to play](queries/how-to-play-worldai.md).
 - [CharacterCreation](concepts/CharacterCreation.md) — Letting the GM build your character, or building it yourself.
 - [CharacterMode](concepts/CharacterMode.md) — The default composer button, and the modes the game switches to on its own.
 - [Combat](concepts/Combat.md) — How a fight runs, start to finish.

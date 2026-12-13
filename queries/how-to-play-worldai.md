@@ -1,7 +1,7 @@
 ---
 title: HowToPlay
 created: 2026-06-19
-updated: 2026-11-02
+updated: 2026-12-12
 type: query
 tags: [wa-tutorial, wa-faq]
 sources: []
@@ -24,59 +24,54 @@ screenshots:
   - queries/images/how-to-play-worldai/step6-modes-act-think-god-mobile.png
 ---
 
-# How to Play WorldArchitect.AI
+# How to Play WorldAI
 
 Your first 30 minutes with the game, step by step.
 
-**The short version:** sign in, click **Play a campaign**, choose the custom path, describe the world and character you want, add an optional portrait, and **Enter the World**. You do not need to know the rules before playing. **Dragon Knight Campaign** is the ready-made quick start if you want to skip designing a world.
+**The short version:** enter through the browser or iPhone/iPad app, then start **Play a campaign** or choose the ready-made **Dragon Knight Campaign**. Follow the entry steps below to see when sign-in is required.
 
-The Dragon Knight screenshots are real captures from a playthrough and show an earlier interface; the custom-world screenshot shows an example setup. The Game of Thrones wizard and play screenshots show the present interface. Use the written steps for the current labels and controls. See [Screenshot provenance](#screenshot-provenance) for dates and viewports.
+The screenshots show earlier layouts. Use the written instructions for the six-screen custom wizard. Shared links may skip the campaign choice and prefill details.
 
 ## Before you start
 
-You'll need a web browser and a Google account. That's it — playing includes a daily turn allowance. If you pick Dragon Knight, you don't even need an idea for a setting.
+Use a browser at [worldrpg.ai](https://worldrpg.ai) on desktop or Android. If the page shows the guest option, play in that browser up to its displayed limit and sign in there to keep the story. For a prepared shared story, choose **Save campaign and continue** when prompted. Clearing site data or closing private browsing can make an unsigned story inaccessible. If no guest start appears, choose an available sign-in method before play. The free [iPhone/iPad app](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214) shows the available ways to start. **Dragon Knight Campaign** is the ready-made quick start if you don't have a setting in mind.
 
-## Step 1 — Sign in
+## Step 1 — Enter WorldAI
 
-1. Go to [worldarchitect.ai](https://worldarchitect.ai) ([iPhone/iPad beta on TestFlight](https://testflight.apple.com/join/WRc9S63q)).
-2. Click **Continue with Google**. (On preview and development environments, direct OpenRouter sign-in with account credits is also available).
+1. On desktop or Android, go to [worldrpg.ai](https://worldrpg.ai). On iPhone or iPad, download the [WorldAI app](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214).
+2. In the browser, use the guest option if the page offers it. Otherwise choose an available sign-in method. Preview and development versions may show other options.
+3. In the iPhone/iPad app, start as a guest if offered, or sign in before playing. Follow the save prompts to keep your progress.
 
-You'll land on your **My Campaigns** dashboard. Every session starts here: launch new campaigns, search your history, pick up where you left off.
+After signing in, you'll land on **My Campaigns**. From there, launch a campaign, search your history, or pick up where you left off. A guest start may take you straight to setup.
 
 ![My Campaigns dashboard — empty state, with the new-campaign button in the top-right. This capture is from an earlier build where that button read "Start New Campaign"](images/how-to-play-worldai/step1-dashboard-desktop.png)
 
 ## Step 2 — Open the Campaign Wizard
 
-From the dashboard, click the 📜 **Play a campaign** button in the top-right. That opens the [CampaignWizard](../concepts/CampaignWizard.md): two screens, **Choose Your Campaign** then **Ready to Launch!**.
+On the dashboard, choose **Play a campaign** to open the [Campaign Wizard](../concepts/CampaignWizard.md). If a shared link has already opened setup, check the details it filled in for you.
 
 ## Step 3 — Pick a campaign
 
-Screen one offers two cards:
+On **Choose Your Campaign**, pick **Play a campaign** to create your own story or **Dragon Knight** for a ready-made adventure.
 
-- **Play a campaign** — the custom path. You describe your own world: the **Setting / World** field takes anything you type (Naruto, Baldur's Gate 3, your own setting) and offers eight one-click suggestions, none of which come with pre-written lore.
-- **Dragon Knight Campaign** — the one ready-made module. Full lore, a pre-built hero (Ser Arion, level 1 Paladin), two companions, and a tuned opening scene.
+For a custom story, choosing the first card takes you to screen 2. Use **Next** to move through the remaining questions.
 
-> **A naming trap:** the dashboard button you just clicked and the first card here are both called **Play a campaign**. They are not the same thing — the button opens the wizard, the card chooses the custom path.
-
-**Start with your own story:** keep **Play a campaign** selected. Choose a familiar universe or invent one, then fill in:
-
-1. **Setting / World** — an existing fictional world or your own idea.
-2. **Timeline / Era** — when the story happens; optional.
-3. **Favourite Character / Chosen Protagonist** — who you want to play, or leave it blank for a generated protagonist.
-4. **Setting / world for your adventure** — where you begin and what the world feels like.
-5. **Plot / What-If Direction** — what you want to explore or change.
-6. **Campaign Title** — a name you will recognize on the dashboard.
-7. **Campaign description prompt** — open **Expand** for optional backstory, world lore, tone, or house rules. A few sentences work; a full world bible is optional.
+1. **Choose Your Campaign**. Select **Play a campaign**.
+2. **Choose universe**. Pick a suggested world or type your own.
+3. **Favourite character**. Describe who you want to play.
+4. **What-if**. Describe the change or conflict you want to explore.
+5. **Timeline & details**. Choose when the story begins. Use **Campaign details (optional)** to add background, tone or house rules.
+6. **Ready to Launch!** Review the generated title and summary, make any edits, then choose **Enter the World**.
 
 For example: *A young courier in a floating city discovers that the royal mail contains memories stolen from its citizens. I want mystery, unlikely friendships, and choices that change the city.*
 
 ![Custom campaign fields and expanded description prompt, shown in an earlier interface](../assets/fresh_screenshots/02_wizard_step1_description_prompt.png)
 
-![Current mobile wizard: keep Play a campaign selected, then fill in Setting / World, Timeline / Era, and the character](images/how-to-play-worldai/step3-custom-wizard-setting-mobile.png)
+![Earlier mobile wizard showing setting, timeline and character](images/how-to-play-worldai/step3-custom-wizard-setting-mobile.png)
 
-![Current mobile wizard, further down: protagonist, plot / what-if, and campaign title filled in, with Next at the bottom](images/how-to-play-worldai/step3-custom-wizard-plot-mobile.png)
+![Earlier mobile wizard showing protagonist, plot and campaign title](images/how-to-play-worldai/step3-custom-wizard-plot-mobile.png)
 
-**Want a quick start instead?** Choose **Dragon Knight Campaign**. It fills in the world and Ser Arion's character for you. The screenshots below show that optional path.
+**Want a quick start instead?** Choose **Dragon Knight**, pick your knight and select **Enter world**. The screenshots below show an earlier version of the quick start.
 
 ![Campaign Wizard — Step 1, Choose Your Campaign, captured after clicking the Dragon Knight Campaign card (yellow border), with title "Dragon Knight" and character "Ser Arion" filled in. In this earlier build Dragon Knight was the first card and the custom card read "Custom Campaign"](images/how-to-play-worldai/step2-wizard-setting-desktop.png)
 
@@ -84,7 +79,7 @@ For example: *A young courier in a floating city discovers that the royal mail c
 
 ![Campaign Wizard mobile — Step 1, after clicking the Dragon Knight card](images/how-to-play-worldai/step2-wizard-setting-mobile.png)
 
-Click **Next** and the wizard moves to screen two, **Ready to Launch!** Check the summary, then click **Enter the World** — it sits right under the heading, and again at the bottom next to **Previous**.
+**Portraits for custom stories**
 
 Before launching, you can add an optional character portrait:
 
@@ -93,15 +88,15 @@ Before launching, you can add an optional character portrait:
 
 You can skip this and add a portrait later by tapping the avatar slot in the game header. An existing portrait also offers **AI Portrait**, **Change Photo**, and **Remove**. See [the full portrait guide](../concepts/CampaignWizard.md#2-character-portrait-avatar).
 
-![Current mobile Ready to Launch: AI generate portrait selected, a generated portrait, and the editable Character description](images/how-to-play-worldai/step3-avatar-portrait-mobile.jpg)
+![Mobile Ready to Launch: AI generate portrait selected, a generated portrait, and the editable Character description](images/how-to-play-worldai/step3-avatar-portrait-mobile.jpg)
 
 ![Campaign Wizard — Step 2, Ready to Launch, scrolled down to the optional Character Avatar uploader and the Campaign Summary card. Padlocks mark the rows Dragon Knight fills in for you](images/how-to-play-worldai/step3-wizard-launch-desktop.png)
 
-Going custom instead? Write 1-3 sentences in the **Setting / world for your adventure** field, or open the **Campaign description prompt** (the last field, behind an **Expand** button) and paste a whole world bible — length is almost never your constraint. See [CampaignDesign](../concepts/CampaignDesign.md).
+For a custom story, use **Campaign details (optional)** on screen 5 to add a few sentences about the world or paste a longer backstory. See [CampaignDesign](../concepts/CampaignDesign.md).
 
 ## Step 4 — Create your character
 
-On Dragon Knight your character is already built: **Ser Arion**, Lvl 1 Paladin, STR 16 / CON 14 / CHA 16, 12 HP. The GM shows you the sheet and offers three choices:
+The Dragon Knight example below uses the male preset, **Ser Arion**, a level 1 Paladin with STR 16, CON 14, CHA 16 and 12 HP. You can also choose **Ser Aria** or customize your knight. Follow the character sheet and choices shown for your selection. In this playthrough the GM offered three choices:
 
 1. **Finish Character Creation and Start Game** — accept the build and begin the mission.
 2. **Edit Character** — change stats, skills, or equipment before you start.
@@ -111,7 +106,7 @@ As on every turn, you can also ignore all three and type your own action instead
 
 On a custom campaign with no character, the GM instead offers three ways to build one: **AI Generated**, **Standard D&D** (step-by-step), or **Custom Class**.
 
-For the Dragon Knight quick start, accept the pre-filled character with **Finish Character Creation and Start Game**, or edit it first.
+For the Ser Arion example, accept the pre-filled character with **Finish Character Creation and Start Game**, or edit it first.
 
 In a custom campaign where your description already names a character, the GM opens with a **Character Creation Review** for the character built from your description. Choose **Finish Character Creation and Start Game** to accept it, or **Edit Character** to change it first.
 
@@ -223,7 +218,7 @@ Ask the GM directly: "What should I do next?" or "What are my options?" You'll u
 That's the game. High variance is part of D&D. Plan around it: have backup options, build for advantage, bring healing.
 
 ### "It says I've hit my turn limit"
-The default story-turn allowance is **100 turns in a rolling 24-hour window**, with a separate **50-turn limit in a rolling 5-hour window**. These are rolling windows, not a midnight reset. Your account or chosen provider may have different limits; use the allowance and reset message shown by the game. God Mode and campaign creation have separate allowances. Wait for the displayed reset, or check **⋯ More game actions → Settings** for available provider options; never share an API key in a public post.
+For a signed-in account using the built-in AI, the default story-turn allowance is **100 turns in a rolling 24-hour window**, with a separate **50-turn limit in a rolling 5-hour window**. These are rolling windows, not a midnight reset. Account or provider settings can change the limit; use the allowance and reset message shown by the game. God Mode and campaign creation have separate allowances. Wait for the displayed reset, or check **⋯ More game actions → Settings** for available provider options; never share an API key in a public post.
 
 ## After your first session
 
@@ -248,3 +243,8 @@ The session is real. Every line of narration in the pictures was written by the 
 The custom-world setup image reused from the wiki's existing screenshot assets shows an earlier interface. Its capture date is not established here; it illustrates the fields, not current portrait behavior.
 
 The seven Game of Thrones screenshots were captured **2026-11-02** in a 430×932 browser viewport (shown at 2× resolution) from a custom campaign. The two wizard screenshots show fields that were filled in but not submitted. The Character Creation Review, story, and choices screenshots show a played campaign at Scene 3. The scene-illustration screenshot is a cropped capture, and the Act / Think / God screenshot stacks three crops of the message box, one per mode. The portrait screenshot is an iPhone capture of the same campaign from 2026-10-27.
+
+## Sources
+
+- [WorldAI: Story RPG on the App Store](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214) — platform, price, and first-story-before-sign-in notes, checked 2026-12-12.
+- [WorldAI web app](https://worldrpg.ai) — current browser entry and sign-in path, checked 2026-12-12.

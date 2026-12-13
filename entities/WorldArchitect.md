@@ -1,17 +1,17 @@
 ---
-title: WorldArchitect
+title: WorldAI
 created: 2026-06-19
-updated: 2026-11-03
+updated: 2026-12-12
 type: entity
 tags: [wa-game, wa-system]
 sources: []
 ---
 
-# WorldArchitect.AI
+# WorldAI
 
-WorldArchitect.AI is an AI Game Master for tabletop role-playing, built on D&D 5th Edition rules. You describe what your character does; it narrates what happens, tracks your character sheet, rolls the dice, and remembers the campaign. It runs in a browser at [worldarchitect.ai](https://worldarchitect.ai) — nothing to install — and every campaign is saved, so you can stop mid-scene and pick up next week from any device. Often shortened to WorldAI.
+WorldAI is an AI Game Master for tabletop role-playing, built on D&D 5th Edition rules. You describe what your character does; it narrates what happens, tracks your character sheet, rolls the dice, and remembers the campaign. Browser play is at [worldrpg.ai](https://worldrpg.ai); follow the entry options shown there. Signed-in campaigns save to your account so you can return from another device. See [HowToPlay](../queries/how-to-play-worldai.md) for browser guest limits, signed-in play, and platform steps.
 
-Playing is free. You sign in with Google and get 100 story turns a day (50 in any 5-hour window). God Mode turns and starting new campaigns draw on their own, much larger allowances, so fixing your sheet never costs you story turns. Supplying your own AI provider key raises all of these.
+The [iPhone/iPad app is free to download](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214). Use guest play if offered, or sign in to start. Follow the save prompts to keep your progress. The app shows the active allowance and reset. On Android, use the browser version.
 
 ## What you get
 
@@ -47,3 +47,5 @@ Playing is free. You sign in with Google and get 100 story turns a day (50 in an
 ## Sources
 
 - The live product at [worldarchitect.ai](https://worldarchitect.ai), including its Settings page.
+- The [WorldAI web app](https://worldrpg.ai), including its sign-in page.
+- [WorldAI: Story RPG on the App Store](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214), including current platform and first-story information.

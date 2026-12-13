@@ -1,7 +1,7 @@
 ---
 title: Player Features Reference
 created: 2026-06-20
-updated: 2026-11-03
+updated: 2026-12-12
 type: query
 tags: [wa-system, wa-tutorial]
 ---
@@ -19,9 +19,17 @@ your own code, see [DeveloperAPI](DeveloperAPI.md).
 
 ## Your account
 
-**Sign in with Google or OpenRouter.** On the welcome screen, players choose
-**Continue with Google** for standard production access, or **Sign in with OpenRouter**
-(available on preview and development deployments). Signing in with OpenRouter
+**Follow the browser entry options shown.** At [worldrpg.ai](https://worldrpg.ai)
+on desktop or Android, use the guest option if it appears. A guest
+story is tied to that browser. The page shows the turn limit. Sign in from that
+browser and follow the prompts to save it to your account. Clearing site data or closing a private
+browsing session can make it inaccessible. If the page does not offer a guest
+start, choose an available sign-in method before playing.
+
+**Start on iPhone or iPad.** Download the free [WorldAI: Story RPG app](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214). Start as a guest if offered, or sign in before playing. Follow the save prompts to keep your story.
+
+**OpenRouter sign-in.** Direct **Sign in with OpenRouter** is available on preview
+and development deployments. Signing in with OpenRouter
 lets you play using your OpenRouter credits directly, without needing a Google
 account or copy-pasting API keys. In Settings, an existing account can link
 an OpenRouter sign-in (**Connect OpenRouter sign-in to this account**), or generate
@@ -40,16 +48,25 @@ shows it masked with an eye icon. Clicking the eye fetches the key from the
 server instead of keeping a copy in the browser, and the reveal resets when you
 reload the page. Each reveal is logged as a sensitive action.
 
-**How many turns you get.** The built-in AI gives you 100 turns a day, and no
-more than 50 in any five-hour stretch. Bringing your own provider key raises
-that to 5,000 a day (1,000 per five hours). God Mode turns and campaign creation
+**How many turns you get.** A guest start uses the limit shown on the page. For
+a signed-in account using the built-in AI, the default is 100 story turns in a
+rolling 24-hour window and no more than 50 in any rolling five-hour window.
+Bringing your own provider key has a separate default allowance of 5,000 a day
+(1,000 per five hours). Account policies may vary; the app shows the current
+limit and reset. God Mode turns and campaign creation
 are counted in two further budgets of their own, each with ten times the
 built-in allowance — 1,000 a day and 500 in any five-hour stretch — so
 world-building never eats into your ordinary play. Budgets count across all your
 campaigns, not per campaign. When you run out, a message tells you when your next
 turn unlocks; you can dismiss it without losing your place in the story.
-Operators can lift the limit for individual playtest accounts — that is not
-something you can switch on yourself.
+
+**Saving a story you started before sign-in.** On iPhone and iPad, sign in to
+save the first story you started as a guest. For web play, sign in from the same
+browser while the guest story is available. Follow the save prompts.
+For a prepared shared story, choose **Save campaign and continue**
+when prompted. If the page offers no guest start,
+sign in before creating the campaign. Signed-in campaigns are saved to your
+account. See [HowToPlay](how-to-play-worldai.md) for the current entry steps.
 
 **Personal access tokens are for outside tools.** A token lets a program act as
 you without your Google session. Nothing in Settings creates one today — it is
@@ -127,11 +144,11 @@ without a reload.
 **⋯ More game actions**. The theme is applied before the first paint, so you never see a flash of the wrong one. Your
 choice is remembered in the browser and synced through your account settings.
 
-**Getting started and finding things again.** Every new campaign goes through
-the same two-screen wizard — **Choose Your Campaign**, then **Ready to
-Launch!** — reached from the dashboard's **Play a campaign** button. The first
-screen collects your setting / world, era, character, adventure setting, plot, and title; the
-second shows you what you picked and hands you an **Enter the World** button.
+**Getting started and finding things again.** From the dashboard,
+choose **Play a campaign** to open setup. The six-screen custom path covers
+campaign type, universe, character, what-if, timeline and details, then a
+final review. Select **Enter the World** to begin. Dragon Knight has a
+shorter path where you choose a knight and enter the world.
 Your character is reviewed in the opening scene, after launch, not inside the
 wizard (see [CampaignWizard](../concepts/CampaignWizard.md)). Once you have a
 shelf full of campaigns, the dashboard has a **Search campaigns…** box that
@@ -308,13 +325,14 @@ and **Description**, with Character and Description marked optional and Setting
 not. A **Confirm & Share** button then mints the link. Anything already recorded
 on the campaign is kept as it stands.
 
-**What the person you sent it to sees.** The link opens a plain page that needs
-no sign-in and no account: your world's title, its setting in quotes, a **📜
-Read world overview** panel they can unfold, a credit footer, and a **Play
-in this world →** button. That button drops them into the usual campaign wizard
-with your world's title, character, setting, and description already filled in —
-all of it editable before they launch. What they get is their own campaign, kept
-entirely separate from yours; nothing they do appears in your story. See
+**What the person you sent it to sees.** The link opens a public preview page
+without requiring sign-in. Look for **Play now in your browser**. If the
+campaign has a description, open **Read full world overview** to see more. The **Play now**
+button may open a prefilled campaign wizard. The
+player can edit the title, character, setting, and description there. Follow the
+entry options shown on the next page. A guest start, if offered, follows the
+browser limits above. The new campaign stays separate from yours; nothing the
+other player does appears in your story. See
 [CampaignWizard](../concepts/CampaignWizard.md) for the wizard they land in, and
 [HowToPlay](how-to-play-worldai.md) for what happens after they enter the world.
 
@@ -326,3 +344,8 @@ entirely separate from yours; nothing they do appears in your story. See
 - [HowToPlay](how-to-play-worldai.md) and
   [CampaignDesign](../concepts/CampaignDesign.md) — getting started and
   designing your own campaign.
+
+## Sources
+
+- [WorldAI web app](https://worldrpg.ai), including the production sign-in page, checked 2026-12-12.
+- [WorldAI: Story RPG on the App Store](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214), including current first-story and sign-in notes, checked 2026-12-12.
