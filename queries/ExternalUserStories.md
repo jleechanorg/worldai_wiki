@@ -22,7 +22,7 @@ your own code, see [DeveloperAPI](DeveloperAPI.md).
 **Follow the browser entry options shown.** At [worldrpg.ai](https://worldrpg.ai)
 on desktop or Android, use the guest option if it appears. A guest
 story is tied to that browser. The page shows the turn limit. Sign in from that
-browser to keep it with your account. Clearing site data or closing a private
+browser and follow the prompts to save it to your account. Clearing site data or closing a private
 browsing session can make it inaccessible. If the page does not offer a guest
 start, choose **Continue with Google** or **Use email instead** before playing.
 
@@ -61,8 +61,9 @@ campaigns, not per campaign. When you run out, a message tells you when your nex
 turn unlocks; you can dismiss it without losing your place in the story.
 
 **Saving a story you started before sign-in.** On iPhone and iPad, sign in to
-save the first story you started as a guest. In a browser, sign in in the same
-browser while the guest story is available. If the page offers no guest start,
+save the first story you started as a guest. For web play, sign in from the same
+browser while the guest story is available. Choose **Save campaign and continue**
+when prompted. If the page offers no guest start,
 sign in before creating the campaign. Signed-in campaigns are saved to your
 account. See [HowToPlay](how-to-play-worldai.md) for the current entry steps.
 

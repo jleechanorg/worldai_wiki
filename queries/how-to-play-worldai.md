@@ -34,7 +34,7 @@ The Dragon Knight screenshots are real captures from a playthrough and show an e
 
 ## Before you start
 
-Use a browser at [worldrpg.ai](https://worldrpg.ai) on desktop or Android. If the page shows the guest option, play in that browser up to its displayed limit and sign in there to keep the story. Clearing site data or closing private browsing can make an unsigned story inaccessible. If no guest start appears, choose Google or email before play. The free [iPhone/iPad app](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214) lets you start a first story before sign-in; sign in to save and continue later. **Dragon Knight Campaign** is the ready-made quick start if you don't have a setting in mind.
+Use a browser at [worldrpg.ai](https://worldrpg.ai) on desktop or Android. If the page shows the guest option, play in that browser up to its displayed limit and sign in there to keep the story. Choose **Save campaign and continue** when prompted. Clearing site data or closing private browsing can make an unsigned story inaccessible. If no guest start appears, choose Google or email before play. The free [iPhone/iPad app](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214) lets you start a first story before sign-in; sign in to save and continue later. **Dragon Knight Campaign** is the ready-made quick start if you don't have a setting in mind.
 
 ## Step 1 — Enter WorldAI
 
