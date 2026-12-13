@@ -62,7 +62,8 @@ turn unlocks; you can dismiss it without losing your place in the story.
 
 **Saving a story you started before sign-in.** On iPhone and iPad, sign in to
 save the first story you started as a guest. For web play, sign in from the same
-browser while the guest story is available. Choose **Save campaign and continue**
+browser while the guest story is available. Follow the save prompts.
+For a prepared shared story, choose **Save campaign and continue**
 when prompted. If the page offers no guest start,
 sign in before creating the campaign. Signed-in campaigns are saved to your
 account. See [HowToPlay](how-to-play-worldai.md) for the current entry steps.

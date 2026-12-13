@@ -46,5 +46,6 @@ The [iPhone/iPad app is free to download](https://apps.apple.com/us/app/worldai-
 
 ## Sources
 
+- The live product at [worldarchitect.ai](https://worldarchitect.ai), including its Settings page.
 - The [WorldAI web app](https://worldrpg.ai), including its sign-in page.
 - [WorldAI: Story RPG on the App Store](https://apps.apple.com/us/app/worldai-story-rpg/id6823043214), including current platform and first-story information.
