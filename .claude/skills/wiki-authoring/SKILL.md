@@ -1,0 +1,176 @@
+---
+name: wiki-authoring
+description: Authoring contract, schema summary, editing/update/ingestion protocols, skills discovery, review hygiene, voice/style, and file layout for jleechanorg/worldai_wiki.
+---
+
+# WorldAI Wiki Authoring Reference
+
+Detailed authoring rules extracted verbatim from [AGENTS.md](../../../AGENTS.md). All rules here remain in force.
+
+## Purpose and public-content boundary
+
+`jleechanorg/worldai_wiki` is the **public, player-facing reference wiki** for
+[WorldArchitect.AI](https://worldarchitect.ai). It is a curated Markdown wiki
+hosted on GitHub, not the game itself and not the private code repo.
+
+**Audience: public players and external users.** This wiki teaches people
+who use WorldArchitect.AI how to navigate the app, create and play campaigns,
+and shape their stories. Write instructions they can follow without access to
+the development team, private repositories, databases, or operator tools.
+Existing developer-reference pages serve external integrators; they are not a
+home for internal reporting or operational notes.
+
+**UI refreshes start from the current interface.** Verify the visible labels,
+menus, navigation and workflows before rewriting a how-to. Prefer the running
+app when accessible; otherwise check the current UI source and clearly state
+any live-verification limits in the review, not as a new player-facing audit
+section. Check open wiki PRs for overlapping changes before editing.
+
+**Public-content boundary.** Do not publish internal analytics definitions,
+account activity reports, audit receipts, private implementation paths or
+revisions, debugging notes, or agent coordination in player pages or the wiki
+log. Read authorized implementation sources to check a claim, then explain
+only the behavior useful to a player. Use synthetic examples rather than
+account details. A UI redesign refresh is about user-facing guidance, not an
+internal engineering audit.
+
+## Schema contract
+
+`SCHEMA.md` is the single source of truth for wiki conventions. The summary:
+
+- **File names**: lowercase, hyphens, no spaces.
+- **Frontmatter** is required on every page:
+  ```yaml
+  ---
+  title: Page Title
+  created: YYYY-MM-DD
+  updated: YYYY-MM-DD
+  type: entity | concept | comparison | query | summary | source | schema
+  tags: [from-taxonomy]
+  sources: [path/ToAnotherPage.md]
+  ---
+  ```
+- **Markdown links only.** No Obsidian-style `[[wikilinks]]`.
+- **At least 2 outbound links** to other wiki pages per page.
+- **`## Sources` section** required when the page ingests raw material.
+- **Page thresholds**: ~250 lines max; split before that. Archive fully
+  superseded pages to `_archive/` and remove from index.
+
+## Editing protocol (required)
+
+Before touching any file, document (in your reasoning, not in the file):
+
+1. **GOAL** — what this change is for and which audience it serves.
+2. **MODIFICATION** — exactly which paragraphs / sections change.
+3. **NECESSITY** — why a new page is needed (or why an existing page is the
+   better home).
+4. **INTEGRATION PROOF** — at least one existing wiki page that already
+   touches this topic, plus the entry you'll add to `index.md` and `log.md`.
+
+Default to **integrating into existing pages**. New file creation is last
+resort. Integration order:
+
+1. Existing similar page (most common).
+2. Existing utility / FAQ.
+3. Existing summary / overview.
+4. Existing `concepts/` or `queries/` page that already covers the system.
+5. New `concepts/<system>.md` only if no existing page fits.
+6. New page type (e.g. `comparisons/`) only with justification in `log.md`.
+
+## Update protocol (required)
+
+When you modify any file:
+
+1. **Frontmatter**: bump `updated` to today's date.
+2. **`## Sources`**: extend, do not remove.
+3. **`index.md`**: if you added a page, register it under the correct
+   section.
+4. **`log.md`**: append a one-line entry in the format
+   `## [YYYY-MM-DD] action | subject` where `action` is one of
+   `ingest, update, query, lint, create, archive, delete`. Describe only the
+   player-facing change; never record private audit or analytics details.
+5. **Run lints**:
+   ```bash
+   python -m pytest tests/ -v -m "not slow"
+   python scripts/lint_wikilinks.py
+   ```
+6. **Commit** with a clear message in the form
+   `type(scope): short summary` (e.g. `docs(external-stories): add US-026..US-100 public-facing equivalents`).
+
+## Source ingestion protocol
+
+When you ingest a new source (e.g. an updated internal spec):
+
+1. **Do not mirror the source into this repo.** The wiki is public; internal
+   specs stay where they live. Read the source, then write from it.
+2. **Cite public sources a reader can open** when a citation is useful.
+   Keep private-source verification details in the review process, not in
+   player pages or the wiki log. Do not add private revision or audit receipts.
+3. **Summarize, do not duplicate.** Wiki pages describe what the source says
+   in player-facing language; they do not copy-paste code or internal
+   identifiers.
+4. **Flag contradictions** in frontmatter `contradictions: [page-name]` and
+   call them out in the lint report.
+
+## Skills discovery
+
+Before starting work, scan:
+
+- `~/.claude/skills/` (personal)
+- `.claude/skills/` (project)
+- `.codex/skills/` (Codex mirror of selected Claude skills)
+
+Relevant skills for this repo include:
+
+- `hermes-deploy-pipeline` — staging-first → production push pattern (if the
+  wiki is published via the same Hermes pipeline).
+- `worldarchitect` — high-level context on the WorldArchitect.AI project.
+- `pr-clean-worktree` and `pr-branch-from-main` — worktree hygiene for PRs.
+
+Personal skills win when conflicts exist.
+
+## Additional authoring references and review hygiene
+
+When available, the `worldarchitect` skill includes
+`references/worldai-wiki-authoring.md`, covering the external-audience rewrite
+recipe, schema, and common review issues. Check personal skill directories
+listed above and `~/.hermes_prod/skills/`; use only available, authorized tools.
+
+Review the diff before opening a PR. Check for orphan screenshots, accidental
+auth-bypass disclosures, private paths, story-ID collisions and broken Markdown
+links. Land known fixes before publication rather than assuming review bots
+will catch them later. Keep the human-review requirement; do not enable
+auto-merge as part of a documentation refresh. If another authorized action
+merges a PR before fixes land, use a focused follow-up branch from `origin/main`
+and reference the original PR.
+
+## Voice and style
+
+- **Active voice**, present tense for behaviour, past tense for actions.
+- **Short paragraphs** (2–4 sentences).
+- **Tables** for system matrices and configuration references.
+- **Code blocks** for example prompts, JSON, dice notation, CLI invocations.
+- **No emoji** in section headers; emoji are fine inline for status flags.
+- **No marketing fluff**. Operational and evidence-led. Match the existing
+  pages.
+
+## File organization
+
+```
+/
+├── README.md                  # top-level orientation
+├── CLAUDE.md                  # symlink -> AGENTS.md
+├── GEMINI.md                  # symlink -> AGENTS.md
+├── AGENTS.md                  # this contract (cross-tool single source of truth)
+├── SCHEMA.md                  # wiki conventions
+├── index.md                   # full page catalog
+├── log.md                     # chronological action log
+├── concepts/                  # concept pages (combat, dice, factions, ...)
+├── entities/                  # entity pages (campaigns, characters, systems)
+├── queries/                   # question-answering pages (FAQs, how-tos, user stories)
+├── comparisons/               # side-by-side comparisons
+├── scripts/                   # lint + link-check scripts
+├── tests/                     # pytest wikilink + markdown regressions
+├── .claude/skills/            # repo-local agent skills
+└── .github/workflows/         # CI workflows (lint, HTTP check)
+```
